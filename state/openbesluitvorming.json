@@ -1,5 +1,5 @@
 {
- "cursor": "161081",
+ "cursor": "161106",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -2498,6 +2498,30 @@
    ],
    "name": "Raadsvoorstellen weekoverzicht",
    "start_date": "2026-10-18T00:00:00Z"
+  },
+  "meeting:ibabs:gemeente:utrecht:7347a5e8-12c6-423d-a880-32f385b3261e": {
+   "agenda": [
+    {
+     "agenda_items": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:e991b758-f39c-4de7-9608-9b45f917a81c",
+       "name": "Raadsvoorstel Fasttrack middenhuur Papendorp Noord",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e991b758-f39c-4de7-9608-9b45f917a81c"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:18324ddb-0e2d-42c6-914f-6138cc60c16c",
+       "name": "Artist impressions gebouw Atlas Papendorp (november 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=18324ddb-0e2d-42c6-914f-6138cc60c16c"
+      }
+     ],
+     "id": "agenda_item:ibabs:gemeente:utrecht:86f5250b-28a8-4d97-9349-92171b329f2c",
+     "is_heading": false,
+     "title": "Raadsvoorstel Fasttrack: middenhuur Papendorp Noord"
+    }
+   ],
+   "name": "Raadsvoorstellen weekoverzicht",
+   "start_date": "2026-12-13T00:00:00Z"
   },
   "meeting:ibabs:gemeente:utrecht:8a3baafd-17bb-4b7c-9730-57e6a1321732": {
    "agenda": [
