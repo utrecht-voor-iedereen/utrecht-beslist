@@ -1,5 +1,5 @@
 {
- "cursor": "161106",
+ "cursor": "161153",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -2501,6 +2501,29 @@
   },
   "meeting:ibabs:gemeente:utrecht:7347a5e8-12c6-423d-a880-32f385b3261e": {
    "agenda": [
+    {
+     "agenda_items": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:3d8b672f-34c0-4eb8-808b-d97cfa237a99",
+       "name": "Raadsvoorstel Kaderstelling NvU (UPG) voor delegatie omgevingsplan (december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3d8b672f-34c0-4eb8-808b-d97cfa237a99"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:18419680-4ef5-4799-bd41-54aea9219b8f",
+       "name": "Kaderstelling Nota van Uitgangspunten (UPG)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=18419680-4ef5-4799-bd41-54aea9219b8f"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:83414d00-c949-459b-9d64-c3e5ade05df1",
+       "name": "MET WIJZIGINGEN Raadsvoorstel Kaderstelling NvU (UPG) voor delegatie omgevingsplan",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=83414d00-c949-459b-9d64-c3e5ade05df1"
+      }
+     ],
+     "id": "agenda_item:ibabs:gemeente:utrecht:478fd3ab-db11-4893-9757-3fd72e07f41d",
+     "is_heading": false,
+     "title": "Raadsvoorstel Kaderstelling Nota van Uitgangspunten voor delegatie wijziging omgevingsplan"
+    },
     {
      "agenda_items": [],
      "documents": [
