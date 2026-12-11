@@ -1,5 +1,5 @@
 {
- "cursor": "161153",
+ "cursor": "161196",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -3050,6 +3050,11 @@
    "name": "Raadsvoorstellen weekoverzicht",
    "start_date": "2026-10-11T00:00:00Z"
   },
+  "meeting:ibabs:gemeente:utrecht:ba00ad27-f944-4eea-834d-dfd4c1d46655": {
+   "agenda": [],
+   "name": "Gemeenteraad",
+   "start_date": "2026-12-17T09:00:00Z"
+  },
   "meeting:ibabs:gemeente:utrecht:bf97c6c7-fee3-456e-b609-11cd2512ea9b": {
    "agenda": [
     {
@@ -3619,5 +3624,5 @@
    "start_date": "2026-09-20T00:00:00Z"
   }
  },
- "snapshot_at": "2026-12-04T06:22:47.660858+00:00"
+ "snapshot_at": "2026-12-11T22:27:00.804393+00:00"
 }
