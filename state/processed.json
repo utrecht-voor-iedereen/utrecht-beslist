@@ -1,5 +1,987 @@
 [
   {
+    "doc_id": "d14df40e-a978-4183-a7ef-94e221026a79",
+    "titel_kort_nl": "Kader NvU delegatie omgevingsplan",
+    "title_short_en": "Framework NvU delegation plan",
+    "samenvatting_nl": "Dit voorstel stelt een kader vast voor een Nota van Uitgangspunten (NvU) zodat de gemeenteraad per project kan beslissen of de wijziging van het omgevingsplan wordt gedelegeerd aan het college.",
+    "summary_en": "The proposal defines a framework for a Note of Starting Points (NvU) allowing the council to decide per project whether to delegate changes to the environmental plan to the executive board.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "",
+    "key_figure_en": "",
+    "frase_impacto_nl": "Inwoners zien sneller bouwprojecten omdat de wijziging van het omgevingsplan kan worden gedelegeerd.",
+    "impact_sentence_en": "Residents will experience faster project timelines as plan changes can be delegated.",
+    "punt_1_wat_nl": "📌 Wat: Vaststellen van een kader voor de Nota van Uitgangspunten (NvU).",
+    "bullet_1_what_en": "📌 What: Establish a framework for the Note of Starting Points (NvU).",
+    "punt_2_wie_nl": "👥 Wie & Waar: Het college van B&W en alle toekomstige complexe bouwprojecten in Utrecht.",
+    "bullet_2_who_en": "👥 Who & Where: The mayor and aldermen and all future complex development projects in Utrecht.",
+    "punt_3_geld_nl": "💶 Impact & Kosten: Geen extra kosten vermeld.",
+    "bullet_3_cost_en": "💶 Impact & Budget: No additional costs mentioned.",
+    "contexto_nl": "🎯 Context: Het voorstel volgt op een eerder besluit (amendement A215) om de delegatie van omgevingsplanwijzigingen te versnellen.",
+    "context_en": "🎯 Background: The proposal follows a previous amendment (A215) to speed up delegation of environmental plan changes.",
+    "consecuencias_nl": "🏘️ Gevolgen: Versnelling van besluitvormingsprocessen bij complexe bouwprojecten.",
+    "consequences_en": "🏘️ Consequences: Faster decision-making for complex development projects.",
+    "plazo_nl": "📅 Uitvoering: Verwacht start in 2027.",
+    "timeline_en": "📅 Timeline: Expected start in 2027.",
+    "title_short_es": "Marco NvU delegación plan",
+    "summary_es": "La propuesta define un marco para una Nota de Puntos de Partida (NvU) que permite al consejo decidir por proyecto si delega la modificación del plan ambiental al ejecutivo.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "",
+    "impact_sentence_es": "Los residentes verán plazos de proyecto más rápidos al poder delegarse los cambios del plan.",
+    "bullet_1_what_es": "📌 Qué: Establecer un marco para la Nota de Puntos de Partida (NvU).",
+    "bullet_2_who_es": "👥 Quién y dónde: El alcalde y los concejales y todos los proyectos complejos futuros en Utrecht.",
+    "bullet_3_cost_es": "💶 Impacto y presupuesto: No se mencionan costos adicionales.",
+    "context_es": "🎯 Contexto: La propuesta sigue a una enmienda previa (A215) para acelerar la delegación de cambios al plan ambiental.",
+    "consequences_es": "🏘️ Consecuencias: Toma de decisiones más rápida para proyectos de desarrollo complejos.",
+    "timeline_es": "📅 Ejecución: Inicio previsto en 2027.",
+    "title_short_tr": "NvU çerçevesi delege planı",
+    "summary_tr": "Bu teklif, belediyenin proje bazında çevre planı değişikliklerini yürütme kuruluna devredip devredilmeyeceğini belirlemesini sağlayan bir Başlangıç Notu (NvU) çerçevesi oluşturur.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "",
+    "impact_sentence_tr": "İkamet edenler, plan değişikliklerinin devredilebilmesiyle proje sürelerinin hızlanmasını görecek.",
+    "bullet_1_what_tr": "📌 Ne: Başlangıç Notu (NvU) için bir çerçeve oluşturmak.",
+    "bullet_2_who_tr": "👥 Kim ve Nerede: Utrecht’teki belediye başkanı, belediye üyeleri ve tüm karmaşık projeler.",
+    "bullet_3_cost_tr": "💶 Etki ve Bütçe: Ek maliyet belirtilmemiştir.",
+    "context_tr": "🎯 Gerekçe: Teklif, çevre planı değişikliklerinin delege edilmesini hızlandırmak için önceki bir değişiklik (A215) sonrasında geliyor.",
+    "consequences_tr": "🏘️ Sonuçlar: Karmaşık geliştirme projelerinde karar alma sürecinin hızlanması.",
+    "timeline_tr": "📅 Takvim: Başlangıç 2027 olarak bekleniyor.",
+    "title_short_pt_br": "Marco NvU delegação plano",
+    "summary_pt_br": "A proposta define um marco para uma Nota de Pontos de Partida (NvU) que permite ao conselho decidir por projeto se delega alterações ao plano ambiental ao executivo.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "",
+    "impact_sentence_pt_br": "Os moradores terão prazos de projetos mais rápidos, pois as mudanças no plano podem ser delegadas.",
+    "bullet_1_what_pt_br": "📌 O que: Estabelecer um marco para a Nota de Pontos de Partida (NvU).",
+    "bullet_2_who_pt_br": "👥 Quem e Onde: O prefeito e vereadores e todos os projetos complexos futuros em Utrecht.",
+    "bullet_3_cost_pt_br": "💶 Impacto e Orçamento: Nenhum custo adicional mencionado.",
+    "context_pt_br": "🎯 Contexto: A proposta segue uma emenda anterior (A215) para acelerar a delegação de mudanças no plano ambiental.",
+    "consequences_pt_br": "🏘️ Consequências: Decisões mais rápidas para projetos de desenvolvimento complexos.",
+    "timeline_pt_br": "📅 Cronograma: Início previsto para 2027.",
+    "title_short_pt_pt": "Marco NvU delegação plano",
+    "summary_pt_pt": "A proposta define um marco para uma Nota de Pontos de Partida (NvU) que permite ao conselho decidir por projeto se delega alterações ao plano ambiental ao executivo.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "",
+    "impact_sentence_pt_pt": "Os residentes terão prazos de projetos mais rápidos, pois as alterações ao plano podem ser delegadas.",
+    "bullet_1_what_pt_pt": "📌 O que: Estabelecer um marco para a Nota de Pontos de Partida (NvU).",
+    "bullet_2_who_pt_pt": "👥 Quem e Onde: O prefeito e vereadores e todos os projetos complexos futuros em Utrecht.",
+    "bullet_3_cost_pt_pt": "💶 Impacto e Orçamento: Nenhum custo adicional mencionado.",
+    "context_pt_pt": "🎯 Contexto: A proposta segue uma emenda anterior (A215) para acelerar a delegação de mudanças no plano ambiental.",
+    "consequences_pt_pt": "🏘️ Consequências: Decisões mais rápidas para projetos de desenvolvimento complexos.",
+    "timeline_pt_pt": "📅 Calendário: Início previsto para 2027.",
+    "title_short_fr": "Cadre NvU délégation plan",
+    "summary_fr": "La proposition définit un cadre pour une Note de Points de Départ (NvU) permettant au conseil de décider projet par projet de déléguer les modifications du plan environnemental à l’exécutif.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "",
+    "impact_sentence_fr": "Les habitants verront les projets avancer plus vite grâce à la délégation des modifications du plan.",
+    "bullet_1_what_fr": "📌 Quoi : Établir un cadre pour la Note de Points de Départ (NvU).",
+    "bullet_2_who_fr": "👥 Qui & Où : Le maire, les exécutifs et tous les projets complexes futurs à Utrecht.",
+    "bullet_3_cost_fr": "💶 Impact & Budget : Aucun coût supplémentaire indiqué.",
+    "context_fr": "🎯 Contexte : La proposition fait suite à un amendement antérieur (A215) visant à accélérer la délégation des modifications du plan environnemental.",
+    "consequences_fr": "🏘️ Conséquences : Décisions plus rapides pour les projets de développement complexes.",
+    "timeline_fr": "📅 Calendrier : Démarrage prévu en 2027.",
+    "title_short_de": "Rahmen NvU Delegation Plan",
+    "summary_de": "Der Vorschlag definiert einen Rahmen für eine Note of Starting Points (NvU), die dem Rat ermöglicht, projektbezogen zu entscheiden, ob Änderungen am Umweltplan an die Exekutive delegiert werden.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "",
+    "impact_sentence_de": "Einwohner erleben schnellere Projektabläufe, weil Planänderungen delegiert werden können.",
+    "bullet_1_what_de": "📌 Was: Einen Rahmen für die Note of Starting Points (NvU) festlegen.",
+    "bullet_2_who_de": "👥 Wer & Wo: Der Bürgermeister, die Aldermen und alle zukünftigen komplexen Bauprojekte in Utrecht.",
+    "bullet_3_cost_de": "💶 Wirkung & Budget: Keine zusätzlichen Kosten angegeben.",
+    "context_de": "🎯 Kontext: Der Vorschlag folgt einer früheren Änderung (A215), um die Delegation von Änderungen am Umweltplan zu beschleunigen.",
+    "consequences_de": "🏘️ Folgen: Schnellere Entscheidungsfindung bei komplexen Bauprojekten.",
+    "timeline_de": "📅 Zeitplan: Erwarteter Start im Jahr 2027.",
+    "thema": [
+      "bestuur-financien",
+      "groen-klimaat"
+    ],
+    "wijken": [
+      "Overig"
+    ],
+    "impact": "gemiddeld",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3d8b672f-34c0-4eb8-808b-d97cfa237a99",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Groq (openai/gpt-oss-120b)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Kaderstelling Nota van Uitgangspunten voor delegatie wijziging omgevingsplan",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Kaderstelling NvU (UPG) voor delegatie omgevingsplan (december 2026)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3d8b672f-34c0-4eb8-808b-d97cfa237a99",
+        "size": 0
+      },
+      {
+        "name": "Kaderstelling Nota van Uitgangspunten (UPG)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=18419680-4ef5-4799-bd41-54aea9219b8f",
+        "size": 0
+      },
+      {
+        "name": "MET WIJZIGINGEN Raadsvoorstel Kaderstelling NvU (UPG) voor delegatie omgevingsplan",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=83414d00-c949-459b-9d64-c3e5ade05df1",
+        "size": 0
+      },
+      {
+        "name": "Dossier 5455 voorblad.pdf",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7bd94de4-6a8a-4f8b-8538-224c1f4015a0",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
+    "doc_id": "d0882df8-454c-4eb3-879f-7f67ddc551f3",
+    "titel_kort_nl": "Nota Scharlakendreef 3",
+    "title_short_en": "Note Scharlakendreef 3",
+    "samenvatting_nl": "De gemeente wil het voormalige schoolgebouw aan de Scharlakendreef 3 herontwikkelen tot een geïntegreerd gezondheidscentrum met ongeveer 40 sociale huurwoningen voor ouderen, en een groene buitenruimte.",
+    "summary_en": "The municipality proposes to redevelop the former school building on Scharlakendreef 3 into an integrated health centre with about 40 social rental homes for seniors and a green public space.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "",
+    "key_figure_en": "",
+    "frase_impacto_nl": "Inwoners krijgen een nieuw gezondheidscentrum en circa 40 betaalbare huurwoningen voor ouderen.",
+    "impact_sentence_en": "Residents will gain a new health centre and about 40 affordable rental homes for seniors.",
+    "punt_1_wat_nl": "📌 Wat: Herontwikkeling tot gezondheidscentrum met 40 sociale huurwoningen.",
+    "bullet_1_what_en": "📌 What: Redevelopment into a health centre with 40 social rental homes.",
+    "punt_2_wie_nl": "👥 Wie & Waar: Overvecht‑Zuid, gericht op ouderen en zorggebruikers.",
+    "bullet_2_who_en": "👥 Who & Where: Overvecht‑South, targeting seniors and care users.",
+    "punt_3_geld_nl": "💶 Impact & Kosten: Geen extra kosten vermeld in het document.",
+    "bullet_3_cost_en": "💶 Impact & Budget: No extra costs mentioned in the document.",
+    "contexto_nl": "🎯 Context: Leegstaande gemeentelijke panden in Overvecht moeten herontwikkeld worden volgens de strategische doelen van de wijk.",
+    "context_en": "🎯 Background: Vacant municipal properties in Overvecht need redevelopment to meet the district’s long‑term strategic goals.",
+    "consecuencias_nl": "🏘️ Gevolgen: Een nieuw gezondheidscentrum en extra sociale huurwoningen komen bij de buurt, met meer groen en betere bereikbaarheid.",
+    "consequences_en": "🏘️ Consequences: A new health centre and additional social rental homes will appear in the neighbourhood, with more green space and improved access.",
+    "plazo_nl": "📅 Uitvoering: Verwacht start in 2027 (kwartaal 2).",
+    "timeline_en": "📅 Timeline: Expected start in 2027 (Q2).",
+    "title_short_es": "Nota Scharlakendreef 3",
+    "summary_es": "El municipio propone reurbanizar el antiguo edificio escolar de la Scharlakendreef 3 en un centro de salud integrado con unas 40 viviendas sociales para mayores y un espacio exterior verde.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "",
+    "impact_sentence_es": "Los residentes contarán con un nuevo centro de salud y unas 40 viviendas de alquiler asequibles para mayores.",
+    "bullet_1_what_es": "📌 Qué: Reurbanización en centro de salud con 40 viviendas sociales.",
+    "bullet_2_who_es": "👥 Quién y dónde: Overvecht‑Sur, dirigido a mayores y usuarios de servicios de salud.",
+    "bullet_3_cost_es": "💶 Impacto y presupuesto: No se mencionan costos adicionales.",
+    "context_es": "🎯 Contexto: Los inmuebles municipales vacíos en Overvecht requieren reurbanización para cumplir los objetivos estratégicos del barrio.",
+    "consequences_es": "🏘️ Consecuencias: Aparecerá un nuevo centro de salud y más viviendas sociales, con más zonas verdes y mejor accesibilidad.",
+    "timeline_es": "📅 Ejecución: Inicio previsto en 2027 (T2).",
+    "title_short_tr": "Scharlakendreef 3 Notu",
+    "summary_tr": "Belediye, Scharlakendreef 3'teki eski okul binasını, yaklaşık 40 sosyal kiralık yaşlı konutlu entegre bir sağlık merkezi ve yeşil bir dış mekâna dönüştürmeyi öneriyor.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "",
+    "impact_sentence_tr": "Sakinler yeni bir sağlık merkezi ve yaklaşık 40 uygun fiyatlı yaşlı konutuna sahip olacak.",
+    "bullet_1_what_tr": "📌 Ne: Sağlık merkezi ve 40 sosyal kiralık konut olarak yeniden geliştirme.",
+    "bullet_2_who_tr": "👥 Kim ve Nerede: Overvecht‑Güney, yaşlılar ve sağlık hizmeti kullanıcıları için.",
+    "bullet_3_cost_tr": "💶 Etki ve Bütçe: Belgede ek maliyet belirtilmemiştir.",
+    "context_tr": "🎯 Gerekçe: Overvecht'teki boş belediye binaları, bölgenin uzun vadeli stratejik hedeflerine uygun şekilde yeniden geliştirilmelidir.",
+    "consequences_tr": "🏘️ Sonuçlar: Mahallede yeni bir sağlık merkezi ve ek sosyal kiralık konutlar, daha fazla yeşil alan ve iyileştirilmiş ulaşım olacak.",
+    "timeline_tr": "📅 Takvim: Başlangıç 2027 (2. çeyrek) bekleniyor.",
+    "title_short_pt_br": "Nota Scharlakendreef 3",
+    "summary_pt_br": "A prefeitura propõe transformar o antigo prédio escolar da Scharlakendreef 3 em um centro de saúde integrado com cerca de 40 casas de aluguel social para idosos e um espaço verde.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "",
+    "impact_sentence_pt_br": "Os moradores terão um novo centro de saúde e cerca de 40 casas de aluguel acessíveis para idosos.",
+    "bullet_1_what_pt_br": "📌 O que: Reurbanização para centro de saúde com 40 casas de aluguel social.",
+    "bullet_2_who_pt_br": "👥 Quem e Onde: Overvecht‑Sul, focado em idosos e usuários de saúde.",
+    "bullet_3_cost_pt_br": "💶 Impacto e Orçamento: Nenhum custo extra mencionado.",
+    "context_pt_br": "🎯 Contexto: Imóveis municipais vazios em Overvecht precisam ser reurbanizados para atender aos objetivos estratégicos do bairro.",
+    "consequences_pt_br": "🏘️ Consequências: Surgirá um novo centro de saúde e mais casas de aluguel social, com mais áreas verdes e melhor acesso.",
+    "timeline_pt_br": "📅 Cronograma: Início previsto para 2027 (2º trimestre).",
+    "title_short_pt_pt": "Nota Scharlakendreef 3",
+    "summary_pt_pt": "A câmara propõe transformar o antigo edifício escolar da Scharlakendreef 3 num centro de saúde integrado com cerca de 40 casas de arrendamento social para idosos e um espaço verde.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "",
+    "impact_sentence_pt_pt": "Os residentes terão um novo centro de saúde e cerca de 40 casas de arrendamento acessíveis para idosos.",
+    "bullet_1_what_pt_pt": "📌 O que: Reurbanização para centro de saúde com 40 casas de arrendamento social.",
+    "bullet_2_who_pt_pt": "👥 Quem e Onde: Overvecht‑Sul, focado em idosos e utilizadores de saúde.",
+    "bullet_3_cost_pt_pt": "💶 Impacto e Orçamento: Nenhum custo extra mencionado.",
+    "context_pt_pt": "🎯 Contexto: Imóveis municipais vazios em Overvecht precisam ser reurbanizados para cumprir os objetivos estratégicos do bairro.",
+    "consequences_pt_pt": "🏘️ Consequências: Surgirá um novo centro de saúde e mais casas de arrendamento social, com mais áreas verdes e melhor acesso.",
+    "timeline_pt_pt": "📅 Calendário: Início previsto para 2027 (2.º trimestre).",
+    "title_short_fr": "Note Scharlakendreef 3",
+    "summary_fr": "La municipalité propose de transformer l’ancien bâtiment scolaire de la Scharlakendreef 3 en un centre de santé intégré avec environ 40 logements sociaux pour seniors et un espace extérieur vert.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "",
+    "impact_sentence_fr": "Les habitants disposeront d’un nouveau centre de santé et d’environ 40 logements locatifs abordables pour seniors.",
+    "bullet_1_what_fr": "📌 Quoi : Réaménagement en centre de santé avec 40 logements sociaux.",
+    "bullet_2_who_fr": "👥 Qui & Où : Overvecht‑Sud, destiné aux seniors et usagers de santé.",
+    "bullet_3_cost_fr": "💶 Impact & Budget : Aucun coût supplémentaire indiqué.",
+    "context_fr": "🎯 Contexte : Les bâtiments municipaux vacants d’Overvecht doivent être réaménagés pour répondre aux objectifs stratégiques du quartier.",
+    "consequences_fr": "🏘️ Conséquences : Un nouveau centre de santé et davantage de logements sociaux, avec plus d’espaces verts et un meilleur accès.",
+    "timeline_fr": "📅 Calendrier : Démarrage prévu en 2027 (T2).",
+    "title_short_de": "Notiz Scharlakendreef 3",
+    "summary_de": "Die Gemeinde plant, das ehemalige Schulgebäude in der Scharlakendreef 3 zu einem integrierten Gesundheitszentrum mit etwa 40 Sozialmietwohnungen für Senioren und einem grünen Außenbereich umzubauen.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "",
+    "impact_sentence_de": "Einwohner erhalten ein neues Gesundheitszentrum und etwa 40 bezahlbare Mietwohnungen für Senioren.",
+    "bullet_1_what_de": "📌 Was: Umgestaltung zu Gesundheitszentrum mit 40 Sozialmietwohnungen.",
+    "bullet_2_who_de": "👥 Wer & Wo: Overvecht‑Süd, für Senioren und Pflegebedürftige.",
+    "bullet_3_cost_de": "💶 Wirkung & Budget: Keine zusätzlichen Kosten angegeben.",
+    "context_de": "🎯 Kontext: Leerstehende kommunale Gebäude in Overvecht sollen im Einklang mit den langfristigen Zielen des Stadtteils umgestaltet werden.",
+    "consequences_de": "🏘️ Folgen: Ein neues Gesundheitszentrum und zusätzliche Sozialmietwohnungen, mehr Grünflächen und verbesserte Erreichbarkeit.",
+    "timeline_de": "📅 Zeitplan: Geplanter Start 2027 (Q2).",
+    "thema": [
+      "wonen",
+      "groen-klimaat",
+      "bestuur-financien"
+    ],
+    "wijken": [
+      "Overvecht"
+    ],
+    "impact": "gemiddeld",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=0c1d5dde-4700-420d-84f9-8fdcadacf0a8",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Groq (openai/gpt-oss-120b)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Vaststelling Nota van Uitgangspunten Scharlakendreef 3",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Nota van Uitgangspunten Scharlakendreef 3",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=0c1d5dde-4700-420d-84f9-8fdcadacf0a8",
+        "size": 0
+      },
+      {
+        "name": "Nota van Uitgangspunten  Scharlakendreef 3",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=8e1277c9-3726-4a57-96f4-f94ef702af17",
+        "size": 0
+      },
+      {
+        "name": "Toelichting grondexploitatie Scharlakendreef Deel A (Openbaar)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=34ce9086-e464-4f2a-a63c-55dc92bf4663",
+        "size": 0
+      },
+      {
+        "name": "Samenwerkingsverslag Scharlakendreef 3",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=2e9f4141-d546-4459-b666-6f54f240d832",
+        "size": 0
+      },
+      {
+        "name": "Aanmeldnotitie plan-mer-beoordeling Scharlakendreef 3",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=967784d3-6127-487c-b7d2-b2b5b416c116",
+        "size": 0
+      },
+      {
+        "name": "Dossier 5421 voorblad.pdf",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f49eacb4-9a0c-43c1-be7a-263cce106198",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
+    "doc_id": "ab6fb60f-2d0d-46d7-adca-b3e61e531a9a",
+    "titel_kort_nl": "Aanpassing Varia Verordeningen gemeenteraad Utrecht",
+    "title_short_en": "Amendment of Various Regulations Utrecht City Council",
+    "samenvatting_nl": "Het presidium stelt voor om verschillende verordeningen van de gemeenteraad aan te passen. Hierin worden onder andere de namen van het dagelijks bestuur van de raad gewijzigd in presidium en van de commissie personeelszorg in werkgeverscommissie. Ook worden enkele technische verduidelijkingen doorgevoerd in de reglementen van de raad.",
+    "summary_en": "The presidium proposes amending several council regulations. Key changes include updating official names, such as renaming the daily board to presidium and the CPR to employers committee. Additionally, several technical clarifications are made to procedural rules.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "",
+    "key_figure_en": "",
+    "frase_impacto_nl": "Met deze aanpassingen worden de vergaderregels en benamingen binnen de Utrechtse gemeenteraad duidelijker en beter gestroomlijnd.",
+    "impact_sentence_en": "With these adjustments, the meeting rules and official terms within the Utrecht city council become clearer and more streamlined.",
+    "punt_1_wat_nl": "📌 Het wijzigen van namen en technische regels in de interne verordeningen van de gemeenteraad.",
+    "bullet_1_what_en": "📌 Amending names and technical rules in internal council regulations.",
+    "punt_2_wie_nl": "👥 Dit betreft de gemeenteraad van Utrecht, raadsleden en interne raadsorganen.",
+    "bullet_2_who_en": "👥 This affects the Utrecht city council, council members, and internal council bodies.",
+    "punt_3_geld_nl": "💶 De aanpassing omvat de jaarlijkse indexering van fractiebijdragen; er staan geen specifieke bedragen in het document.",
+    "bullet_3_cost_en": "💶 The adjustment includes annual indexing of faction contributions; no specific amounts are stated in the document.",
+    "contexto_nl": "🎯 Om de herkenbaarheid en uniformiteit van benamingen met andere gemeenten te vergroten en de regels van de raad te verduidelijken.",
+    "context_en": "🎯 To increase recognition and uniformity of terms with other municipalities and clarify internal council rules.",
+    "consecuencias_nl": "🏘️ Interne werkwijzen en reglementen van de gemeenteraad worden aangepast en beter afgestemd op de praktijk.",
+    "consequences_en": "🏘️ Internal working methods and regulations of the city council are updated and better aligned with daily practice.",
+    "plazo_nl": "📅 Vergaderdatum gemeenteraad: 17 december 2026.",
+    "timeline_en": "📅 City council meeting date: 17 December 2026.",
+    "title_short_es": "Modificación de varias ordenanzas municipales de Utrecht",
+    "summary_es": "El presidio propone modificar varias ordenanzas del pleno municipal. Los cambios principales incluyen actualizar nombres oficiales, como renombrar la junta directiva a presidio. Asimismo, se introducen aclaraciones técnicas en las normas de procedimiento.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "",
+    "impact_sentence_es": "Con estas adaptaciones, las reglas de reunión y las denominaciones del pleno municipal de Utrecht serán más claras y fluidas.",
+    "bullet_1_what_es": "📌 Modificación de nombres y normas técnicas en las ordenanzas internas del consejo.",
+    "bullet_2_who_es": "👥 Afecta al consejo municipal de Utrecht, concejales y órganos internos.",
+    "bullet_3_cost_es": "💶 La modificación incluye la indexación anual de las contribuciones a los grupos; no se mencionan importes específicos en el documento.",
+    "context_es": "🎯 Para aumentar la uniformidad de la denominación con otros municipios y aclarar las normas procedimentales del consejo.",
+    "consequences_es": "🏘️ Se actualizan los métodos de trabajo internos y reglamentos del consejo para adaptarlos a la práctica diaria.",
+    "timeline_es": "📅 Fecha de la sesión del consejo municipal: 17 de diciembre de 2026.",
+    "title_short_tr": "Utrecht Belediye Meclisi Çeşitli Yönetmelik Değişiklikleri",
+    "summary_tr": "Başkanlık kurulu, belediye meclisine ait çeşitli yönetmeliklerin değiştirilmesini önermektedir. Temel değişiklikler arasında günlük yönetim kurulunun adının presidium olarak değiştirilmesi yer almaktadır. Ayrıca prosedür kurallarında bazı teknik açıklamalar yapılmaktadır.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "",
+    "impact_sentence_tr": "Bu düzenlemelerle Utrecht belediye meclisinin toplantı kuralları ve resmi unvanları daha net ve düzenli hale gelecektir.",
+    "bullet_1_what_tr": "📌 Belediye meclisinin iç yönetmeliklerindeki isimlerin ve teknik kuralların değiştirilmesi.",
+    "bullet_2_who_tr": "👥 Bu durum Utrecht belediye meclisini, meclis üyelerini ve iç organları etkilemektedir.",
+    "bullet_3_cost_tr": "💶 Düzenleme, parti grubu katkılarının yıllık endekslenmesini içerir; belgede belirli bir tutar belirtilmemiştir.",
+    "context_tr": "🎯 Diğer belediyelerle terim birliği sağlamak ve meclis iç kurallarını netleştirmek amacıyla sunulmuştur.",
+    "consequences_tr": "🏘️ Belediye meclisinin iç çalışma yöntemleri ve yönetmelikleri güncellenmekte ve uygulamaya uygun hale getirilmektedir.",
+    "timeline_tr": "📅 Belediye meclisi toplantı tarihi: 17 Aralık 2026.",
+    "title_short_pt_br": "Alteração de várias ordenanças do conselho municipal",
+    "summary_pt_br": "O presídio propõe alterar vários regulamentos do conselho municipal. As principais mudanças incluem a atualização de nomes oficiais, como alterar a junta diretiva para presídio. Além disso, são feitas correções técnicas nas regras de procedimento.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "",
+    "impact_sentence_pt_br": "Com essas adaptações, as regras de reunião e os termos oficiais do conselho municipal de Utrecht se tornam mais claros e eficientes.",
+    "bullet_1_what_pt_br": "📌 Alteração de nomes e regras técnicas nos regulamentos internos do conselho.",
+    "bullet_2_who_pt_br": "👥 Isso afeta o conselho municipal de Utrecht, vereadores e órgãos internos do conselho.",
+    "bullet_3_cost_pt_br": "💶 A alteração inclui o reajuste anual das contribuições às bancadas; nenhum valor específico é mencionado no documento.",
+    "context_pt_br": "🎯 Para aumentar a padronização dos termos com outros municípios e esclarecer as regras internas do conselho.",
+    "consequences_pt_br": "🏘️ Os métodos de trabalho internos e regulamentos do conselho municipal são atualizados para melhor se alinharem à prática.",
+    "timeline_pt_br": "📅 Data da reunião do conselho municipal: 17 de dezembro de 2026.",
+    "title_short_pt_pt": "Alteração de várias regulamentações do conselho municipal",
+    "summary_pt_pt": "O presídio propõe alterar vários regulamentos do conselho municipal. As principais alterações incluem a atualização de nomes oficiais, como alterar a junta diretiva para presídio. Além disso, são feitas clarificações técnicas nas regras de procedimento.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "",
+    "impact_sentence_pt_pt": "Com estas adaptações, as regras de reunião e os termos oficiais do conselho municipal de Utrecht tornam-se mais claros e eficientes.",
+    "bullet_1_what_pt_pt": "📌 Alteração de nomes e regras técnicas nos regulamentos internos do conselho.",
+    "bullet_2_who_pt_pt": "👥 Isto afeta o conselho municipal de Utrecht, vereadores e órgãos internos do conselho.",
+    "bullet_3_cost_pt_pt": "💶 A alteração inclui a atualização anual das contribuições para os grupos parlamentares; nenhum valor específico é mencionado no documento.",
+    "context_pt_pt": "🎯 Para aumentar a uniformização dos termos com outros municípios e esclarecer as regras internas do conselho.",
+    "consequences_pt_pt": "🏘️ Os métodos de trabalho internos e regulamentos do conselho municipal são atualizados para melhor se alinharem à prática.",
+    "timeline_pt_pt": "📅 Data da reunião do conselho municipal: 17 de dezembro de 2026.",
+    "title_short_fr": "Modification de diverses ordonnances du conseil municipal",
+    "summary_fr": "Le présidium propose de modifier plusieurs règlements du conseil municipal. Les changements principaux incluent la mise à jour de noms officiels, comme le renommage du bureau exécutif en présidium. De plus, des clarifications techniques sont apportées aux règles de procédure.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "",
+    "impact_sentence_fr": "Avec ces adaptations, les règles de réunion et les termes officiels au sein du conseil municipal d'Utrecht deviennent plus clairs.",
+    "bullet_1_what_fr": "📌 Modification des noms et des règles techniques dans les règlements internes du conseil.",
+    "bullet_2_who_fr": "👥 Cela concerne le conseil municipal d'Utrecht, les conseillers et les organes internes.",
+    "bullet_3_cost_fr": "💶 La modification inclut l'indexation annuelle des contributions aux groupes; aucun montant spécifique n'est mentionné dans le document.",
+    "context_fr": "🎯 Pour accroître la cohérence des termes avec d'autres municipalités et clarifier les règles internes du conseil.",
+    "consequences_fr": "🏘️ Les méthodes de travail internes et les règlements du conseil municipal sont mis à jour pour s'adapter à la pratique.",
+    "timeline_fr": "📅 Date de la réunion du conseil municipal : 17 décembre 2026.",
+    "title_short_de": "Änderung verschiedener Verordnungen des Gemeinderats Utrecht",
+    "summary_de": "Das Präsidium schlägt vor, verschiedene Verordnungen des Gemeinderats anzupassen. Zu den wichtigsten Änderungen gehört die Aktualisierung offizieller Bezeichnungen wie die Umbenennung des Tagesvorstands in Präsidium. Zudem werden technische Klarstellungen in den Verfahrensregeln vorgenommen.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "",
+    "impact_sentence_de": "Mit diesen Anpassungen werden die Sitzungsregeln und Bezeichnungen im Gemeinderat von Utrecht klarer und besser strukturiert.",
+    "bullet_1_what_de": "📌 Änderung von Bezeichnungen und technischen Regeln in den internen Verordnungen des Rates.",
+    "bullet_2_who_de": "👥 Dies betrifft den Gemeinderat von Utrecht, Ratsmitglieder und interne Ratsorgane.",
+    "bullet_3_cost_de": "💶 Die Änderung umfasst die jährliche Indexierung der Fraktionsbeiträge; im Dokument werden keine spezifischen Beträge genannt.",
+    "context_de": "🎯 Um die Einheitlichkeit der Bezeichnungen mit anderen Gemeinden zu erhöhen und interne Ratsregeln zu klären.",
+    "consequences_de": "🏘️ Interne Arbeitsweisen und Verordnungen des Gemeinderats werden aktualisiert und besser an die Praxis angepasst.",
+    "timeline_de": "📅 Datum der Ratssitzung: 17. Dezember 2026.",
+    "thema": [
+      "bestuur-financien"
+    ],
+    "wijken": [
+      "Overig"
+    ],
+    "impact": "laag",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=59a020ae-39c7-45bd-b408-0684d27fcb6b",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Google Gemini (gemini-3.6-flash)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Varia Verordeningen 17 dec 2026",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Varia Verordeningen 17 dec 2026 DEF2",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=59a020ae-39c7-45bd-b408-0684d27fcb6b",
+        "size": 0
+      },
+      {
+        "name": "Reglement van Orde gemeenteraad Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=34adab87-6eb5-440d-b9dd-8be95ac3e3b9",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Reglement van Orde gemeenteraad 16 juli 2026 (ongewijzigd)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7f9a957a-dfb3-4db8-b247-082efe8be387",
+        "size": 0
+      },
+      {
+        "name": "Reglement van Orde gemeenteraad Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=031e215b-cb37-46b1-81ca-5dba7f991662",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de raadscommissies 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=fa15c82e-880d-4296-8d32-e3a406095240",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij verordening op de raadscommissies 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=2c38d44b-2219-4af9-9eaf-057e88cbe65f",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de raadscommissies 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6ed7b32e-6ed8-42c3-b7af-7946eef08b56",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij verordening op de raadscommissies 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=959117b7-fe41-4331-83bd-2d8d8f24498e",
+        "size": 0
+      },
+      {
+        "name": "Verordening rechtspositie raads- en commissieleden gemeente Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b8075ea2-cacc-4c0b-903f-143418825afe",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Verordening rechtspositie raads- en commissieleden 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=28675c3b-3c6e-4f2c-b0dd-00b3f6a7ee93",
+        "size": 0
+      },
+      {
+        "name": "Verordening rechtspositie raads- en commissieleden gemeente Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7762a7f3-44a5-4ed3-96a5-a42f1896b2e1",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Verordening rechtspositie raads- en commissieleden 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=efe2b732-50e1-4180-be9f-f65c56c21bac",
+        "size": 0
+      },
+      {
+        "name": "Besluit tot wijziging Verordening financiële bijdrage fracties Utrecht 17 dec 2026",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=9e2c1c38-2f7b-4f17-9773-e2fd1a07b530",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de financiële bijdrage aan fracties gemeente Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b4e661e0-806f-4c0f-a1d0-91094542799d",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de financiële bijdrage aan fracties gemeente Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=d73bbe7e-0418-4ba6-8efc-397a0f45a3fe",
+        "size": 0
+      },
+      {
+        "name": "Verordening Werkgeverscommissie gemeente Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=06c98a02-5f8c-42eb-8d98-0df39f8e2c01",
+        "size": 0
+      },
+      {
+        "name": "Verordening Werkgeverscommissie gemeente Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e09ab9da-52b0-4318-8562-930708bc735f",
+        "size": 0
+      },
+      {
+        "name": "Besluit tot wijziging Verordening bezwaarschriften gemeenteraad 17 dec 2026",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e6ad1c0c-a735-495b-9001-fd98e5b6daee",
+        "size": 0
+      },
+      {
+        "name": "Verordening voor de behandeling van de bezwaarschriften gemeenteraad Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=d3260691-fd0c-4110-be60-c23bdd314612",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Verordening voor de behandeling van de bezwaarschriften 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6adeac01-d6f4-40d3-933a-e774421461ce",
+        "size": 0
+      },
+      {
+        "name": "Verordening Rekenkamer gemeente Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a6b4a65c-35a3-46ed-ad3b-cb4457dfd56f",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Verordening Rekenkamer 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=1e203d8c-d9b8-4bf5-a2f6-f473c245f66c",
+        "size": 0
+      },
+      {
+        "name": "Verordening Rekenkamer gemeente Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=fa0e9cac-ac9a-483b-919b-5dae5f69cf18",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij Verordening Rekenkamer 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f3a84429-0cfe-4da4-9b48-3b4465b49a5f",
+        "size": 0
+      },
+      {
+        "name": "Verordening gemeentelijke ombudsman Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=08ce9fc9-54e5-4850-b21d-186ad9d5d3e3",
+        "size": 0
+      },
+      {
+        "name": "Verordening gemeentelijke ombudsman Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=709cdc2d-0c00-4ddc-a1af-95b49fbf46b9",
+        "size": 0
+      },
+      {
+        "name": "Besluit tot wijziging Verordening op de ambtelijke bijstand 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=09f2dbea-9ccd-468a-8949-ff598fbc33f9",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de ambtelijke bijstand + toelichting 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=5591b760-8f60-4400-985b-1140b7bd5f8c",
+        "size": 0
+      },
+      {
+        "name": "Verordening op de ambtelijke bijstand + toelichting najaar 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a2c751ea-11d5-421f-91fc-f648c838cb58",
+        "size": 0
+      },
+      {
+        "name": "Instructie voor de griffier gemeente Utrecht 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=0ff27a0d-252f-47bd-8c60-38f52792851b",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij instructie griffier 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c6f823d8-6ca4-4f4d-968b-f2c4a49eeb63",
+        "size": 0
+      },
+      {
+        "name": "Instructie voor de griffier gemeente Utrecht 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6a4e3960-7431-41e6-8af6-989196ba227e",
+        "size": 0
+      },
+      {
+        "name": "Toelichting bij instructie griffier 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=fcb3febe-544b-4241-ab55-4a748172cbea",
+        "size": 0
+      },
+      {
+        "name": "Mandaatregeling raad en BM met toelichting 17 dec 2026 DEF",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f920fbeb-c9b2-4c8e-b673-c0979f9a35cb",
+        "size": 0
+      },
+      {
+        "name": "Mandaatregeling raad en BM met toelichting 17 dec 2026 MW",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=96f226e1-12dd-4d53-a4d1-821a1b533585",
+        "size": 0
+      },
+      {
+        "name": "Bijlage 1 RvO Spreektijdregeling 16 juli 2026 (ongewijzigd)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=ac4a652b-6150-4845-81b0-d9c9eb3cc234",
+        "size": 0
+      },
+      {
+        "name": "Bijlage 1 Overzicht raadscommissies d.d. 16 juli 2026 (ongewijzigd)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=bc8319a3-a040-4061-8f14-1980720a8223",
+        "size": 0
+      },
+      {
+        "name": "Bijlage 2 Cieverordening Uitgangspunten spreektijdenregeling 29 januari 2026 (ongewijzigd)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f7e047c9-c153-4e42-ae07-1b4d8911f296",
+        "size": 0
+      },
+      {
+        "name": "Dossier 5590 voorblad.pdf",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3f33d49f-98d9-403c-9ea9-963d51547b44",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
+    "doc_id": "90b19aa6-1810-42f2-8622-d0750482e492",
+    "titel_kort_nl": "Voorkeursbeslissing Merwedelijn",
+    "title_short_en": "Preferred decision Merwedelijn line",
+    "samenvatting_nl": "Het college stelt voor in te stemmen met de voorkeursbeslissing voor de Merwedelijn, een nieuwe deels ondergrondse tramverbinding tussen Utrecht Centraal en Westraven. Daarnaast wordt voorgesteld om budget beschikbaar te stellen voor de planning- en studiefase van 2027 tot en met 2031. Dit voorstel moet overbelasting rond het station voorkomen en nieuwe woon- en werklocaties beter bereikbaar maken.",
+    "summary_en": "The executive board proposes to approve the preferred decision for the Merwedelijn, a new partially underground tram connection between Utrecht Central and Westraven. Additionally, it is proposed to allocate budget for the planning and study phase from 2027 through 2031. This proposal aims to prevent overcrowding around Utrecht Central and improve accessibility to new housing and work locations.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "€ 1.805 miljoen excl. btw",
+    "key_figure_en": "€ 1,805 million excl. VAT",
+    "frase_impacto_nl": "Er komt een nieuwe, deels ondergrondse tramverbinding tussen Utrecht Centraal en Westraven die helpt de stad en nieuwe woonwijken bereikbaar te houden.",
+    "impact_sentence_en": "A new, partly underground tram line will connect Utrecht Central and Westraven to keep the city and new residential areas accessible.",
+    "punt_1_wat_nl": "📌 Wat: Een voorkeursbeslissing voor een deels ondergrondse tramverbinding (Merwedelijn) met ondergrondse haltes tussen Utrecht Centraal en Westraven.",
+    "bullet_1_what_en": "📌 What: A preferred decision for a partly underground tram line (Merwedelijn) with underground stops between Utrecht Central and Westraven.",
+    "punt_2_wie_nl": "👥 Wie & Waar: Reizigers via Utrecht Centraal, inwoners en bezoekers van Utrecht Zuidwest, Kanaleneiland, Westraven en toekomstige wijken zoals Groot Merwede en Rijnenburg.",
+    "bullet_2_who_en": "👥 Who & Where: Passengers via Utrecht Central, residents and visitors of Utrecht Southwest, Kanaleneiland, Westraven, and future districts like Groot Merwede and Rijnenburg.",
+    "punt_3_geld_nl": "💶 Impact & Kosten: Taakstellend budget van € 1.805 miljoen excl. btw (waarvan Utrecht € 280 miljoen bijdraagt) en € 97,4 miljoen voor de planning- en studiefase (waarvan Utrecht € 15,1 miljoen bijdraagt).",
+    "bullet_3_cost_en": "💶 Impact & Budget: Target budget of €1,805 million excl. VAT (Utrecht share: €280 million) and €97.4 million for the planning and study phase (Utrecht share: €15.1 million).",
+    "contexto_nl": "🎯 Context: De regio moet de komende decennia circa 165.000 woningen en 110.000 arbeidsplaatsen realiseren, waardoor het huidige OV-systeem zijn capaciteitsgrenzen bereikt.",
+    "context_en": "🎯 Background: In the coming decades, the region must build around 165,000 homes and create 110,000 jobs, bringing the current public transport system to its capacity limits.",
+    "consecuencias_nl": "🏘️ Gevolgen: Er komt een ondergrondse halte bij Utrecht Centraal en 2 of 3 ondergrondse haltes richting Westraven, en de Tram Kanaleneiland blijft rijden volgens het bestaande tracé.",
+    "consequences_en": "🏘️ Consequences: An underground station will be built at Utrecht Central with 2 or 3 underground stops towards Westraven, while the Kanaleneiland tram continues on its existing route.",
+    "plazo_nl": "📅 Uitvoering: Planning- en studiefase van 2027 tot en met 2031.",
+    "timeline_en": "📅 Timeline: Planning and study phase from 2027 through 2031.",
+    "title_short_es": "Decisión preferente de la línea Merwedelijn",
+    "summary_es": "La junta propone aprobar la decisión preferente para la Merwedelijn, una nueva conexión de tranvía parcialmente subterránea entre Utrecht Central y Westraven. Asimismo, se propone asignar un presupuesto para la fase de planificación y estudio entre 2027 y 2031. Esta propuesta busca evitar el colapso en torno a la estación central y mejorar el acceso a nuevas zonas de vivienda y trabajo.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "1.805 millones de euros IVA excl.",
+    "impact_sentence_es": "Habrá una nueva línea de tranvía parcialmente subterránea entre Utrecht Central y Westraven para mantener accesible la ciudad y las nuevas zonas residenciales.",
+    "bullet_1_what_es": "📌 Qué: Una decisión preferente para una línea de tranvía parcialmente subterránea (Merwedelijn) con paradas subterráneas entre Utrecht Central y Westraven.",
+    "bullet_2_who_es": "👥 Quién y dónde: Pasajeros por Utrecht Central, vecinos y visitantes de Utrecht Suroeste, Kanaleneiland, Westraven y futuros barrios como Groot Merwede y Rijnenburg.",
+    "bullet_3_cost_es": "💶 Impacto y presupuesto: Presupuesto fijado de 1.805 millones de euros IVA excl. (Utrecht aporta 280 millones) y 97,4 millones para la fase de planificación y estudio (Utrecht aporta 15,1 millones).",
+    "context_es": "🎯 Contexto: La región debe construir unos 165.000 hogares y crear 110.000 puestos de trabajo en las próximas décadas, lo que lleva al sistema actual de transporte público al límite de su capacidad.",
+    "consequences_es": "🏘️ Consecuencias: Se construirá una parada subterránea en Utrecht Central y 2 o 3 paradas subterráneas hacia Westraven, mientras que el tranvía de Kanaleneiland seguirá circulando por su trazado actual.",
+    "timeline_es": "📅 Ejecución: Fase de planificación y estudio de 2027 a 2031.",
+    "title_short_tr": "Merwedelijn hattı tercih kararı",
+    "summary_tr": "Belediye yönetimi, Utrecht Merkez İstasyonu ile Westraven arasında kısmen yer altından geçecek yeni tramvay hattı Merwedelijn için tercih kararının onaylanmasını önermektedir. Ayrıca, 2027-2031 yılları arasındaki planlama ve inceleme aşaması için bütçe ayrılması talep edilmektedir. Bu teklif, merkez istasyondaki yoğunluğu önlemeyi ve yeni konut ile iş alanlarına ulaşımı kolaylaştırmayı amaçlamaktadır.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "KDV hariç 1.805 milyon avro",
+    "impact_sentence_tr": "Utrecht Central ile Westraven arasında şehri ve yeni konut alanlarını erişilebilir tutmaya yardımcı olacak yeni ve kısmen yer altı tramvay hattı yapılacaktır.",
+    "bullet_1_what_tr": "📌 Ne: Utrecht Central ile Westraven arasında yer altı durakları olan kısmen yer altı tramvay hattı (Merwedelijn) için tercih kararı.",
+    "bullet_2_who_tr": "👥 Kim ve Nerede: Utrecht Central üzerinden seyahat edenler, Utrecht Zuidwest, Kanaleneiland, Westraven sakinleri ve Groot Merwede ile Rijnenburg gibi gelecekteki mahallelerin sakinleri ve ziyaretçileri.",
+    "bullet_3_cost_tr": "💶 Etki ve Bütçe: KDV hariç 1.805 milyon avroluk hedef bütçe (Utrecht'in payı 280 milyon avro) ve planlama ile inceleme aşaması için 97,4 milyon avro (Utrecht'in payı 15,1 milyon avro).",
+    "context_tr": "🎯 Gerekçe: Bölge önümüzdeki on yıllarda yaklaşık 165.000 konut ve 110.000 istihdam alanı oluşturmak zorundadır, bu da mevcut toplu taşıma sisteminin kapasite sınırlarına ulaşmasına neden olmaktadır.",
+    "consequences_tr": "🏘️ Sonuçlar: Utrecht Central'de bir yer altı durağı ve Westraven yönünde 2 veya 3 yer altı durağı yapılacak, Kanaleneiland tramvayı ise mevcut güzergahında çalışmaya devam edecektir.",
+    "timeline_tr": "📅 Takvim: 2027-2031 yılları arası planlama ve inceleme aşaması.",
+    "title_short_pt_br": "Decisão preferencial para a linha Merwedelijn",
+    "summary_pt_br": "A junta propõe aprovar a decisão preferencial para a Merwedelijn, uma nova linha de bonde parcialmente subterrânea entre a Estação Central de Utrecht e Westraven. Além disso, propõe-se disponibilizar orçamento para a fase de planejamento e estudo de 2027 a 2031. A proposta visa evitar o excesso de capacidade na estação central e melhorar o acesso a novas áreas residenciais e de trabalho.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "€ 1.805 milhões excl. IVA",
+    "impact_sentence_pt_br": "Haverá uma nova linha de bonde parcialmente subterrânea entre a Estação Central de Utrecht e Westraven para manter a cidade e novos bairros acessíveis.",
+    "bullet_1_what_pt_br": "📌 O que: Uma decisão preferencial para uma linha de bonde parcialmente subterrânea (Merwedelijn) com paradas subterrâneas entre a Estação Central de Utrecht e Westraven.",
+    "bullet_2_who_pt_br": "👥 Quem e Onde: Passageiros por Utrecht Central, moradores e visitantes de Utrecht Sudoeste, Kanaleneiland, Westraven e futuros bairros como Groot Merwede e Rijnenburg.",
+    "bullet_3_cost_pt_br": "💶 Impacto e Orçamento: Orçamento meta de € 1.805 milhões excl. IVA (contribuição de Utrecht: € 280 milhões) e € 97,4 milhões para a fase de planejamento e estudo (contribuição de Utrecht: € 15,1 milhões).",
+    "context_pt_br": "🎯 Contexto: Nas próximas décadas, a região deve construir cerca de 165.000 residências e 110.000 postos de trabalho, fazendo com que o sistema atual de transporte público atinja seus limites de capacidade.",
+    "consequences_pt_br": "🏘️ Consequências: Será construída uma estação subterrânea em Utrecht Central e 2 ou 3 paradas subterrâneas em direção a Westraven, enquanto o bonde de Kanaleneiland continuará operando em seu trajeto atual.",
+    "timeline_pt_br": "📅 Cronograma: Fase de planejamento e estudo de 2027 a 2031.",
+    "title_short_pt_pt": "Decisão preferencial para a linha Merwedelijn",
+    "summary_pt_pt": "O executivo propõe aprovar a decisão preferencial para a Merwedelijn, uma nova linha de elétrico parcialmente subterrânea entre Utrecht Central e Westraven. Além disso, propõe-se disponibilizar orçamento para a fase de planeamento e estudo de 2027 a 2031. A proposta pretende evitar a sobrecarga na estação central e melhorar o acesso a novas áreas residenciais e de trabalho.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "€ 1.805 milhões excl. IVA",
+    "impact_sentence_pt_pt": "Haverá uma nova linha de elétrico parcialmente subterrânea entre Utrecht Central e Westraven para manter a cidade e novos bairros acessíveis.",
+    "bullet_1_what_pt_pt": "📌 O que: Uma decisão preferencial para uma linha de elétrico parcialmente subterrânea (Merwedelijn) com paragens subterrâneas entre Utrecht Central e Westraven.",
+    "bullet_2_who_pt_pt": "👥 Quem e Onde: Passageiros por Utrecht Central, residentes e visitantes de Utrecht Sudoeste, Kanaleneiland, Westraven e futuros bairros como Groot Merwede e Rijnenburg.",
+    "bullet_3_cost_pt_pt": "💶 Impacto e Orçamento: Orçamento-meta de € 1.805 milhões excl. IVA (contribuição de Utrecht: € 280 milhões) e € 97,4 milhões para a fase de planeamento e estudo (contribuição de Utrecht: € 15,1 milhões).",
+    "context_pt_pt": "🎯 Contexto: Nas próximas décadas, a região deve construir cerca de 165.000 habitações e 110.000 postos de trabalho, fazendo com que o sistema atual de transporte público atinja os seus limites de capacidade.",
+    "consequences_pt_pt": "🏘️ Consequências: Será construída uma estação subterrânea em Utrecht Central e 2 ou 3 paragens subterrâneas em direção a Westraven, enquanto o elétrico de Kanaleneiland continuará a circular no seu traçado atual.",
+    "timeline_pt_pt": "📅 Calendário: Fase de planeamento e estudo de 2027 a 2031.",
+    "title_short_fr": "Décision préférentielle pour la ligne Merwedelijn",
+    "summary_fr": "Le collège propose d'approuver la décision préférentielle pour la Merwedelijn, une nouvelle liaison de tramway partiellement souterraine entre Utrecht Central et Westraven. Il est également proposé de débloquer un budget pour la phase de planification et d'étude de 2027 à 2031. Cette proposition vise à éviter la saturation autour de la gare centrale et à desservir de nouveaux zones de logement et d'emploi.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "1 805 millions d'euros HT",
+    "impact_sentence_fr": "Une nouvelle ligne de tramway partiellement souterraine reliera Utrecht Central à Westraven pour maintenir l'accessibilité de la ville et des nouveaux quartiers.",
+    "bullet_1_what_fr": "📌 Quoi : Une décision préférentielle pour une liaison de tramway partiellement souterraine (Merwedelijn) avec des stations souterraines entre Utrecht Central et Westraven.",
+    "bullet_2_who_fr": "👥 Qui & Où : Les voyageurs passant par Utrecht Central, les habitants et visiteurs d'Utrecht Sud-Ouest, Kanaleneiland, Westraven et des futurs quartiers tels que Groot Merwede et Rijnenburg.",
+    "bullet_3_cost_fr": "💶 Impact & Budget : Budget cible de 1 805 millions d'euros HT (dont 280 millions d'euros apportés par Utrecht) et 97,4 millions d'euros pour la phase de planification et d'étude (dont 15,1 millions d'euros par Utrecht).",
+    "context_fr": "🎯 Contexte : Au cours des prochaines décennies, la région doit réaliser environ 165 000 logements et 110 000 emplois, ce qui amène le système de transports publics actuel à ses limites de capacité.",
+    "consequences_fr": "🏘️ Conséquences : Une station souterraine sera construite à Utrecht Central et 2 ou 3 stations souterraines vers Westraven, tandis que le tramway de Kanaleneiland continuera de circuler sur son tracé actuel.",
+    "timeline_fr": "📅 Calendrier : Phase de planification et d'étude de 2027 à 2031.",
+    "title_short_de": "Vorzugsentscheidung für die Merwedelijn",
+    "summary_de": "Der Magistrat schlägt vor, der Vorzugsentscheidung für die Merwedelijn zuzustimmen, eine neue teilweise unterirdische Straßenbahnverbindung zwischen Utrecht Centraal und Westraven. Zudem soll Budget für die Planungs- und Untersuchungsphase von 2027 bis 2031 bereitgestellt werden. Der Antrag soll Überlastungen am Hauptbahnhof verhindern und neue Wohn- und Arbeitsstandorte besser anbinden.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "1.805 Mio. € zzgl. MwSt.",
+    "impact_sentence_de": "Eine neue, teilweise unterirdische Straßenbahnverbindung zwischen Utrecht Centraal und Westraven sorgt für die Erreichbarkeit der Stadt und neuer Wohngebiete.",
+    "bullet_1_what_de": "📌 Was: Eine Vorzugsentscheidung für eine teilweise unterirdische Straßenbahnverbindung (Merwedelijn) mit unterirdischen Haltestellen zwischen Utrecht Centraal und Westraven.",
+    "bullet_2_who_de": "👥 Wer & Wo: Reisende über Utrecht Centraal, Einwohner und Besucher von Utrecht-Südwest, Kanaleneiland, Westraven sowie künftigen Vierteln wie Groot Merwede und Rijnenburg.",
+    "bullet_3_cost_de": "💶 Wirkung & Budget: Zielbudget von 1.805 Mio. € zzgl. MwSt. (davon 280 Mio. € von Utrecht) und 97,4 Mio. € für die Planungs- und Untersuchungsphase (davon 15,1 Mio. € von Utrecht).",
+    "context_de": "🎯 Kontext: In den kommenden Jahrzehnten muss die Region etwa 165.000 Wohnungen und 110.000 Arbeitsplätze schaffen, wodurch das bestehende ÖPNV-System an seine Kapazitätsgrenzen stößt.",
+    "consequences_de": "🏘️ Folgen: Es entsteht eine unterirdische Haltestelle am Hauptbahnhof Utrecht sowie 2 bis 3 unterirdische Haltestellen Richtung Westraven, während die Straßenbahn Kanaleneiland auf der bestehenden Strecke weiterfährt.",
+    "timeline_de": "📅 Zeitplan: Planungs- und Untersuchungsphase von 2027 bis 2031.",
+    "thema": [
+      "verkeer",
+      "bestuur-financien"
+    ],
+    "wijken": [
+      "Binnenstad",
+      "Zuidwest",
+      "Zuid",
+      "Overig"
+    ],
+    "impact": "hoog",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=8a9f8b9b-b206-48a2-b119-f2897e585f84",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Google Gemini (gemini-3.6-flash)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Voorkeursbeslissing Merwedelijn",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Voorkeursbeslissing Merwedelijn",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=8a9f8b9b-b206-48a2-b119-f2897e585f84",
+        "size": 0
+      },
+      {
+        "name": "Raadsbrief Voorkeursbeslissing Merwedelijn en start voorhangprocedure Bestuursovereenkomst Planning- en studiefase Merwedelijn",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=2a116874-7fa4-41b6-9c54-e82d87d3dda1",
+        "size": 0
+      },
+      {
+        "name": "Bestuursovereenkomst planning- en studiefase Merwedelijn, concept september 2026",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=249041da-7ec6-4c5f-ace3-1b0695d62b78",
+        "size": 0
+      },
+      {
+        "name": "Verkenningenrapport en PlanMER MIRT-verkenning OV en Wonen",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=940add10-4b1b-4353-b050-53a562c03d3f",
+        "size": 0
+      },
+      {
+        "name": "Voorkeursbeslissing MIRT-verkenning OV en Wonen",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=96a0050b-f91f-4d16-a6fa-6fad2283be72",
+        "size": 0
+      },
+      {
+        "name": "Samenvatting MIRT-verkenning OV en Wonen",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a0fd0b18-1078-4185-987e-759642fb6b14",
+        "size": 0
+      },
+      {
+        "name": "Participatierapportage MIRT-verkenning OV en Wonen",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e8231881-43a2-4679-857e-008bd7b09327",
+        "size": 0
+      },
+      {
+        "name": "Plan van aanpak op hoofdlijnen Planning- en studiefase Merwedelijn",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f40e7ece-01cd-4369-adb5-b540b57fa5e7",
+        "size": 0
+      },
+      {
+        "name": "Nota van Antwoord MIRT-verkenning OV en Wonen",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=246bddb9-12c6-4fa0-9fe6-8a284ab20aaa",
+        "size": 0
+      },
+      {
+        "name": "Dossier 5555 voorblad.pdf",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=02480055-5425-4f19-bf97-b4dc0c9ffe02",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
+    "doc_id": "7176131c-fd2a-4f25-9bf7-1976956db25b",
+    "titel_kort_nl": "OZB verhoging 2027",
+    "title_short_en": "OZB increase 2027",
+    "samenvatting_nl": "De gemeenteraad krijgt een voorstel voor de OZB‑verordening 2027. De tarieven worden aangepast aan inflatie, de programmabegroting en de WOZ‑ontwikkeling.",
+    "summary_en": "The council is presented with a proposal for the 2027 property tax ordinance. Rates are adjusted for inflation, the program budget and WOZ value developments.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "€ 86",
+    "key_figure_en": "€ 86",
+    "frase_impacto_nl": "Voor een gemiddelde woning stijgt de OZB‑aanslag met € 86 per jaar.",
+    "impact_sentence_en": "For an average house, the property tax increases by € 86 per year.",
+    "punt_1_wat_nl": "📌 Wat: De OZB‑tarieven voor 2027 worden aangepast.",
+    "bullet_1_what_en": "📌 What: The 2027 property tax rates are adjusted.",
+    "punt_2_wie_nl": "👥 Wie & Waar: Alle eigenaren van woningen en niet‑woningen in Utrecht.",
+    "bullet_2_who_en": "👥 Who & Where: All owners of houses and non‑residential properties in Utrecht.",
+    "punt_3_geld_nl": "💶 Impact & Kosten: Gemiddelde stijging € 86 voor woningen, € 2 079 voor niet‑woningen (eigenaren).",
+    "bullet_3_cost_en": "💶 Impact & Budget: Average increase € 86 for houses, € 2 079 for non‑residential owners.",
+    "contexto_nl": "🎯 Context: De OZB‑verordening wordt jaarlijks geactualiseerd om de tarieven af te stemmen op de actuele WOZ‑waarden en de financiële kaders van de programmabegroting.",
+    "context_en": "🎯 Background: The property tax ordinance is updated each year to align rates with current WOZ values and the financial framework of the program budget.",
+    "consecuencias_nl": "🏘️ Gevolgen: Hogere OZB‑aanslagen voor eigenaren, extra inkomsten voor de gemeentelijke begroting.",
+    "consequences_en": "🏘️ Consequences: Higher property tax bills for owners, additional revenue for the municipal budget.",
+    "plazo_nl": "📅 Uitvoering: Inwerkingtreding 1 jan 2027, besluit uiterlijk eind december 2026.",
+    "timeline_en": "📅 Timeline: Effective 1 Jan 2027, decision required by end Dec 2026.",
+    "title_short_es": "Aumento OZB 2027",
+    "summary_es": "Se presenta al consejo una propuesta para la ordenanza del impuesto sobre bienes inmuebles 2027. Las tarifas se ajustan a la inflación, el presupuesto programático y la evolución de los valores catastrales.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "€ 86",
+    "impact_sentence_es": "Para una vivienda media, el impuesto sobre bienes inmuebles sube € 86 al año.",
+    "bullet_1_what_es": "📌 Qué: Se ajustan las tarifas del impuesto sobre bienes inmuebles para 2027.",
+    "bullet_2_who_es": "👥 Quién y dónde: Todos los propietarios de viviendas y locales no residenciales en Utrecht.",
+    "bullet_3_cost_es": "💶 Impacto y presupuesto: Aumento medio de € 86 para viviendas, € 2 079 para propietarios no residenciales.",
+    "context_es": "🎯 Contexto: La ordenanza del impuesto sobre bienes inmuebles se actualiza anualmente para alinear las tarifas con los valores catastrales actuales y el marco financiero del presupuesto programático.",
+    "consequences_es": "🏘️ Consecuencias: Facturas de impuesto sobre bienes inmuebles más altas para los propietarios, ingresos adicionales para el presupuesto municipal.",
+    "timeline_es": "📅 Calendario: Entrada en vigor 1 ene 2027, decisión requerida antes de fin dic 2026.",
+    "title_short_tr": "2027 OZB artışı",
+    "summary_tr": "Belediye meclisine 2027 emlak vergisi yönetmeliği teklifi sunuluyor. Oranlar enflasyon, program bütçesi ve WOZ değer gelişimine göre ayarlanıyor.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "€ 86",
+    "impact_sentence_tr": "Ortalama bir ev için emlak vergisi yılda € 86 artıyor.",
+    "bullet_1_what_tr": "📌 Ne: 2027 OZB oranları ayarlanıyor.",
+    "bullet_2_who_tr": "👥 Kim ve Nerede: Utrecht'teki tüm ev ve gayrimenkul sahipleri.",
+    "bullet_3_cost_tr": "💶 Etki ve Bütçe: Evler için ortalama artış € 86, gayrimenkul sahipleri için € 2 079.",
+    "context_tr": "🎯 Gerekçe: Emlak vergisi yönetmeliği, oranları mevcut WOZ değerleri ve program bütçesinin mali çerçevesiyle uyumlu hale getirmek için her yıl güncellenir.",
+    "consequences_tr": "🏘️ Sonuçlar: Sahipler için daha yüksek emlak vergisi, belediye bütçesine ek gelir.",
+    "timeline_tr": "📅 Takvim: 1 Ocak 2027'de yürürlüğe girer, karar son Aralık 2026'da alınmalı.",
+    "title_short_pt_br": "Aumento OZB 2027",
+    "summary_pt_br": "O conselho recebe uma proposta para a ordem do imposto sobre imóveis de 2027. As alíquotas são ajustadas à inflação, ao orçamento programático e à evolução dos valores WOZ.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "€ 86",
+    "impact_sentence_pt_br": "Para uma casa média, o imposto sobre imóveis aumenta € 86 por ano.",
+    "bullet_1_what_pt_br": "📌 O que: As alíquotas do imposto sobre imóveis de 2027 são ajustadas.",
+    "bullet_2_who_pt_br": "👥 Quem e Onde: Todos os proprietários de casas e imóveis não residenciais em Utrecht.",
+    "bullet_3_cost_pt_br": "💶 Impacto e Orçamento: Aumento médio de € 86 para casas, € 2 079 para proprietários de não‑residenciais.",
+    "context_pt_br": "🎯 Contexto: A ordem do imposto sobre imóveis é atualizada anualmente para alinhar as alíquotas aos valores WOZ atuais e ao quadro financeiro do orçamento programático.",
+    "consequences_pt_br": "🏘️ Consequências: Contas de imposto sobre imóveis mais altas para os proprietários, receita adicional para o orçamento municipal.",
+    "timeline_pt_br": "📅 Cronograma: Vigência 1 jan 2027, decisão necessária até fim de dez 2026.",
+    "title_short_pt_pt": "Aumento OZB 2027",
+    "summary_pt_pt": "O conselho recebe uma proposta para a ordem do imposto sobre imóveis de 2027. As taxas são ajustadas à inflação, ao orçamento programático e à evolução dos valores WOZ.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "€ 86",
+    "impact_sentence_pt_pt": "Para uma casa média, o imposto sobre imóveis aumenta € 86 por ano.",
+    "bullet_1_what_pt_pt": "📌 O que: As taxas do imposto sobre imóveis de 2027 são ajustadas.",
+    "bullet_2_who_pt_pt": "👥 Quem e Onde: Todos os proprietários de casas e imóveis não residenciais em Utrecht.",
+    "bullet_3_cost_pt_pt": "💶 Impacto e Orçamento: Aumento médio de € 86 para casas, € 2 079 para proprietários de não‑residenciais.",
+    "context_pt_pt": "🎯 Contexto: A ordem do imposto sobre imóveis é atualizada anualmente para alinhar as taxas aos valores WOZ atuais e ao quadro financeiro do orçamento programático.",
+    "consequences_pt_pt": "🏘️ Consequências: Contas de imposto sobre imóveis mais altas para os proprietários, receita adicional para o orçamento municipal.",
+    "timeline_pt_pt": "📅 Calendário: Vigência 1 jan 2027, decisão necessária até fim de dez 2026.",
+    "title_short_fr": "Hausse OZB 2027",
+    "summary_fr": "Le conseil reçoit une proposition d'ordonnance de taxe foncière 2027. Les taux sont ajustés à l'inflation, au budget programmatique et à l'évolution des valeurs WOZ.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "€ 86",
+    "impact_sentence_fr": "Pour une maison moyenne, la taxe foncière augmente de 86 € par an.",
+    "bullet_1_what_fr": "📌 Quoi : Les taux de la taxe foncière 2027 sont ajustés.",
+    "bullet_2_who_fr": "👥 Qui & Où : Tous les propriétaires de maisons et de biens non résidentiels à Utrecht.",
+    "bullet_3_cost_fr": "💶 Impact & Budget : Augmentation moyenne de 86 € pour les maisons, 2 079 € pour les propriétaires non résidentiels.",
+    "context_fr": "🎯 Contexte : L'ordonnance de la taxe foncière est mise à jour chaque année pour aligner les taux sur les valeurs WOZ actuelles et le cadre financier du budget programmatique.",
+    "consequences_fr": "🏘️ Conséquences : Factures de taxe foncière plus élevées pour les propriétaires, recettes supplémentaires pour le budget municipal.",
+    "timeline_fr": "📅 Calendrier : Entrée en vigueur le 1 jan 2027, décision requise avant fin déc 2026.",
+    "title_short_de": "OZB-Erhöhung 2027",
+    "summary_de": "Der Rat erhält einen Vorschlag für die OZB‑Verordnung 2027. Die Sätze werden an Inflation, das Programmhaushaltsbudget und die WOZ‑Wertentwicklung angepasst.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "€ 86",
+    "impact_sentence_de": "Für ein durchschnittliches Haus steigt die Grundsteuer um € 86 pro Jahr.",
+    "bullet_1_what_de": "📌 Was: Die OZB‑Sätze für 2027 werden angepasst.",
+    "bullet_2_who_de": "👥 Wer & Wo: Alle Eigentümer von Wohn- und Nichtwohnobjekten in Utrecht.",
+    "bullet_3_cost_de": "💶 Wirkung & Budget: Durchschnittliche Erhöhung € 86 für Häuser, € 2 079 für Nichtwohn‑Eigentümer.",
+    "context_de": "🎯 Kontext: Die OZB‑Verordnung wird jährlich aktualisiert, um die Sätze an aktuelle WOZ‑Werte und den Finanzrahmen des Programmhaushalts anzupassen.",
+    "consequences_de": "🏘️ Folgen: Höhere Grundsteuer für Eigentümer, zusätzliche Einnahmen für den Stadthaushalt.",
+    "timeline_de": "📅 Zeitplan: Inkrafttreten 1 Jan 2027, Entscheidung bis Ende Dez 2026 erforderlich.",
+    "thema": [
+      "bestuur-financien"
+    ],
+    "wijken": [
+      "Overig"
+    ],
+    "impact": "gemiddeld",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=91652a56-bcbe-480e-8ca0-12a54d716014",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Groq (openai/gpt-oss-120b)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Verordening onroerende-zaakbelasting 2027 gemeente Utrecht",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Verordening onroerende-zaakbelasting 2027 gemeente Utrecht",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=91652a56-bcbe-480e-8ca0-12a54d716014",
+        "size": 0
+      },
+      {
+        "name": "Verordening onroerende-zaakbelasting 2027 gemeente Utrecht",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=85d9cee4-5f47-47f5-bf4b-ae7aec22098b",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
+    "doc_id": "6ea0fec0-6dc1-4ba8-b9db-a69cb2072695",
+    "titel_kort_nl": "Normenkader rechtmatigheid 2026",
+    "title_short_en": "Legality Framework 2026",
+    "samenvatting_nl": "Het normenkader rechtmatigheid 2026 bevat alle relevante externe en interne wet‑ en regelgeving voor de financiële rechtmatigheid van de jaarstukken 2026. Het document heeft geen directe financiële consequenties.",
+    "summary_en": "The Legality Framework 2026 includes all relevant external and internal legislation for the financial legality of the 2026 annual accounts. The proposal has no direct financial impact.",
+    "estado_besluit": "⏳ Op de agenda",
+    "status_en": "⏳ On the agenda",
+    "cifra_clave_nl": "",
+    "key_figure_en": "",
+    "frase_impacto_nl": "Inwoners krijgen meer zekerheid dat de jaarstukken voldoen aan alle geldende regels.",
+    "impact_sentence_en": "Residents gain greater assurance that the annual accounts comply with all applicable rules.",
+    "punt_1_wat_nl": "📌 Wat: Vaststellen van het normenkader rechtmatigheid 2026.",
+    "bullet_1_what_en": "📌 What: Adoption of the Legality Framework 2026.",
+    "punt_2_wie_nl": "👥 Wie & Waar: Het college en de raad, voor de hele gemeente Utrecht.",
+    "bullet_2_who_en": "👥 Who & Where: The college and council, city‑wide Utrecht.",
+    "punt_3_geld_nl": "💶 Impact & Kosten: Geen financiële consequenties.",
+    "bullet_3_cost_en": "💶 Impact & Budget: No financial impact.",
+    "contexto_nl": "🎯 Context: Het college moet jaarlijks up‑to‑date wet‑ en regelgeving hebben voor de rechtmatigheidsverantwoording van de jaarstukken.",
+    "context_en": "🎯 Background: The college must keep legislation up‑to‑date each year for the legality accountability of the annual accounts.",
+    "consecuencias_nl": "🏘️ Gevolgen: Het normenkader wordt jaarlijks bijgewerkt, waardoor de jaarstukken 2026 op een solide juridische basis worden opgesteld.",
+    "consequences_en": "🏘️ Consequences: The framework will be updated annually, ensuring the 2026 accounts are built on a solid legal basis.",
+    "plazo_nl": "📅 Uitvoering: Vaststelling uiterlijk 31‑12‑2026.",
+    "timeline_en": "📅 Timeline: Adoption by 31‑Dec‑2026.",
+    "title_short_es": "Marco de legalidad 2026",
+    "summary_es": "El Marco de Legalidad 2026 incluye toda la normativa externa e interna relevante para la legalidad financiera de las cuentas anuales 2026. La propuesta no tiene impacto financiero directo.",
+    "status_es": "⏳ En el orden del día",
+    "key_figure_es": "",
+    "impact_sentence_es": "Los vecinos obtienen mayor seguridad de que las cuentas anuales cumplen con todas las normas aplicables.",
+    "bullet_1_what_es": "📌 Qué: Adoptar el Marco de legalidad 2026.",
+    "bullet_2_who_es": "👥 Quién y dónde: El college y el consejo, en toda Utrecht.",
+    "bullet_3_cost_es": "💶 Impacto y presupuesto: Sin impacto financiero.",
+    "context_es": "🎯 Contexto: El college debe mantener la normativa actualizada cada año para la rendición de cuentas de legalidad de las cuentas anuales.",
+    "consequences_es": "🏘️ Consecuencias: El marco se actualizará anualmente, garantizando que las cuentas 2026 se basen en una base legal sólida.",
+    "timeline_es": "📅 Ejecución: Aprobación antes del 31‑dic‑2026.",
+    "title_short_tr": "Yasal Çerçeve 2026",
+    "summary_tr": "Yasal Çerçeve 2026, 2026 yılı mali raporlarının finansal yasallığı için gerekli tüm dış ve iç mevzuatı içerir. Önerinin doğrudan mali bir etkisi yoktur.",
+    "status_tr": "⏳ Gündemde",
+    "key_figure_tr": "",
+    "impact_sentence_tr": "Sakinler, yıllık hesapların tüm geçerli kurallara uygun olduğuna dair daha fazla güvene sahip olur.",
+    "bullet_1_what_tr": "📌 Ne: 2026 Yasal Çerçevesinin kabulü.",
+    "bullet_2_who_tr": "👥 Kim ve Nerede: Belediye ve meclis, tüm Utrecht.",
+    "bullet_3_cost_tr": "💶 Etki ve Bütçe: Finansal etki yok.",
+    "context_tr": "🎯 Gerekçe: Belediye, yıllık hesapların yasal sorumluluğu için mevzuatı her yıl güncel tutmalıdır.",
+    "consequences_tr": "🏘️ Sonuçlar: Çerçeve her yıl güncellenecek, 2026 hesaplarının sağlam bir yasal temele dayanmasını sağlayacak.",
+    "timeline_tr": "📅 Takvim: 31‑Aralık‑2026 tarihine kadar kabul.",
+    "title_short_pt_br": "Marco de Legalidade 2026",
+    "summary_pt_br": "O Marco de Legalidade 2026 inclui toda a legislação externa e interna relevante para a legalidade financeira das contas anuais de 2026. A proposta não tem impacto financeiro direto.",
+    "status_pt_br": "⏳ Na pauta",
+    "key_figure_pt_br": "",
+    "impact_sentence_pt_br": "Os moradores têm maior garantia de que as contas anuais cumprem todas as normas aplicáveis.",
+    "bullet_1_what_pt_br": "📌 O que: Aprovar o Marco de Legalidade 2026.",
+    "bullet_2_who_pt_br": "👥 Quem e Onde: O executivo e o conselho, em toda Utrecht.",
+    "bullet_3_cost_pt_br": "💶 Impacto e Orçamento: Sem impacto financeiro.",
+    "context_pt_br": "🎯 Contexto: O executivo precisa manter a legislação atualizada anualmente para a prestação de contas de legalidade das contas anuais.",
+    "consequences_pt_br": "🏘️ Consequências: O marco será atualizado anualmente, garantindo que as contas de 2026 tenham uma base legal sólida.",
+    "timeline_pt_br": "📅 Cronograma: Aprovação até 31‑dez‑2026.",
+    "title_short_pt_pt": "Marco de Legalidade 2026",
+    "summary_pt_pt": "O Marco de Legalidade 2026 inclui toda a legislação externa e interna relevante para a legalidade financeira das contas anuais de 2026. A proposta não tem impacto financeiro direto.",
+    "status_pt_pt": "⏳ Na ordem de trabalhos",
+    "key_figure_pt_pt": "",
+    "impact_sentence_pt_pt": "Os residentes têm maior garantia de que as contas anuais cumprem todas as normas aplicáveis.",
+    "bullet_1_what_pt_pt": "📌 O que: Aprovar o Marco de Legalidade 2026.",
+    "bullet_2_who_pt_pt": "👥 Quem e Onde: O executivo e o conselho, em toda Utrecht.",
+    "bullet_3_cost_pt_pt": "💶 Impacto e Orçamento: Sem impacto financeiro.",
+    "context_pt_pt": "🎯 Contexto: O executivo precisa manter a legislação atualizada anualmente para a prestação de contas de legalidade das contas anuais.",
+    "consequences_pt_pt": "🏘️ Consequências: O marco será atualizado anualmente, garantindo que as contas de 2026 tenham uma base legal sólida.",
+    "timeline_pt_pt": "📅 Calendário: Aprovação até 31‑dez‑2026.",
+    "title_short_fr": "Cadre de légalité 2026",
+    "summary_fr": "Le Cadre de légalité 2026 comprend toutes les lois externes et internes pertinentes pour la légalité financière des comptes annuels 2026. La proposition n’a aucun impact financier direct.",
+    "status_fr": "⏳ À l'ordre du jour",
+    "key_figure_fr": "",
+    "impact_sentence_fr": "Les habitants ont une plus grande assurance que les comptes annuels respectent toutes les règles applicables.",
+    "bullet_1_what_fr": "📌 Quoi : Adoption du Cadre de légalité 2026.",
+    "bullet_2_who_fr": "👥 Qui & Où : Le collège et le conseil, dans toute Utrecht.",
+    "bullet_3_cost_fr": "💶 Impact & Budget : Aucun impact financier.",
+    "context_fr": "🎯 Contexte : Le collège doit tenir à jour chaque année la législation pour la responsabilité de légalité des comptes annuels.",
+    "consequences_fr": "🏘️ Conséquences : Le cadre sera mis à jour chaque année, assurant que les comptes 2026 reposent sur une base juridique solide.",
+    "timeline_fr": "📅 Calendrier : Adoption avant le 31‑déc‑2026.",
+    "title_short_de": "Rechtsrahmen 2026",
+    "summary_de": "Der Rechtsrahmen 2026 enthält alle relevanten externen und internen Vorschriften für die finanzielle Rechtmäßigkeit des Jahresabschlusses 2026. Der Vorschlag hat keine direkten finanziellen Auswirkungen.",
+    "status_de": "⏳ Auf der Tagesordnung",
+    "key_figure_de": "",
+    "impact_sentence_de": "Die Einwohner erhalten mehr Sicherheit, dass die Jahresabschlüsse allen geltenden Vorschriften entsprechen.",
+    "bullet_1_what_de": "📌 Was: Verabschiedung des Rechtsrahmens 2026.",
+    "bullet_2_who_de": "👥 Wer & Wo: Der Ausschuss und der Rat, in ganz Utrecht.",
+    "bullet_3_cost_de": "💶 Wirkung & Budget: Keine finanziellen Auswirkungen.",
+    "context_de": "🎯 Kontext: Der Ausschuss muss die Gesetzgebung jährlich aktualisieren für die Rechtsmäßigkeit der Jahresabschlüsse.",
+    "consequences_de": "🏘️ Folgen: Der Rahmen wird jährlich aktualisiert, sodass die Jahresabschlüsse 2026 auf einer soliden Rechtsgrundlage beruhen.",
+    "timeline_de": "📅 Zeitplan: Verabschiedung bis 31‑Dez‑2026.",
+    "thema": [
+      "bestuur-financien"
+    ],
+    "wijken": [
+      "Overig"
+    ],
+    "impact": "laag",
+    "pdf_url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=29333be6-01aa-4843-92ca-f557649c9af9",
+    "date": "2026-12-17T09:00:00Z",
+    "degraded": false,
+    "ai_model": "Groq (openai/gpt-oss-120b)",
+    "state": "agenda",
+    "official_title": "Raadsvoorstel Normenkader rechtmatigheid 2026",
+    "doc_type": "AgendaItem",
+    "classification": "",
+    "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3Aba00ad27-f944-4eea-834d-dfd4c1d46655",
+    "attachments": [
+      {
+        "name": "Raadsvoorstel Normenkader rechtmatigheid 2026",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=29333be6-01aa-4843-92ca-f557649c9af9",
+        "size": 0
+      },
+      {
+        "name": "Normenkader rechtmatigheid 2026",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6b0e9d2e-648b-4c8d-a7a8-39b98c561cbf",
+        "size": 0
+      }
+    ],
+    "source_borrowed_from": ""
+  },
+  {
     "doc_id": "86f5250b-28a8-4d97-9349-92171b329f2c",
     "titel_kort_nl": "Fasttrack middenhuur Papendorp",
     "title_short_en": "Fasttrack middle rent Papendorp",
@@ -1134,7 +2116,7 @@
       },
       {
         "name": "Dossier 5398 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=08cb40a7-3e67-4a6f-888b-55cb9b45de4c",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e0935433-8fcf-4615-bca1-55ab5aa69568",
         "size": 0
       }
     ],
@@ -1269,7 +2251,7 @@
       },
       {
         "name": "Dossier 5468 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=06ee5bfe-887a-4611-aab6-6f846e3d5bd7",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=746b452c-7ece-440f-ae34-01529adfb215",
         "size": 0
       }
     ],
@@ -1420,7 +2402,7 @@
       },
       {
         "name": "Dossier 5361 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6dcad4ae-ce8c-4b91-82b6-264ee59a89d3",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=0ce70177-f047-49a7-b084-bfd2d2c0122d",
         "size": 0
       }
     ],
@@ -1577,7 +2559,7 @@
       },
       {
         "name": "Dossier 5176 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=81d24787-b81a-4248-b89e-35486bcfcd6b",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6e1cc6ec-3bc9-4483-8c34-c312860dabea",
         "size": 0
       }
     ],
@@ -1728,7 +2710,7 @@
       },
       {
         "name": "Dossier 5511 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=04f622fb-91f4-4c9c-b6d6-5aa40f29b4ab",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=df7f6e74-aefb-47fd-9582-328cde8fda07",
         "size": 0
       }
     ],
@@ -1999,7 +2981,7 @@
       },
       {
         "name": "Dossier 5382 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3b1ff0e7-f874-4cd3-84be-9ae39cfd2a96",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=684e486f-9572-4195-bafa-d15a6997cc25",
         "size": 0
       }
     ],
@@ -2263,13 +3245,18 @@
         "size": 0
       },
       {
+        "name": "Verordening maatschappelijke ondersteuning gemeente Utrecht 2027 (na verwerking amendementen)",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=9839dbe5-4943-412b-b1bf-830bd0dcd8e7",
+        "size": 0
+      },
+      {
         "name": "Bijlage Toelichting bij Verordening maatschappelijke ondersteuning gemeente Utrecht 2027",
         "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3014a6d9-6b6c-4c12-8e25-2dc43698c8c3",
         "size": 0
       },
       {
         "name": "Dossier 5340 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a496bf37-094e-4e1d-946d-e593cb92a326",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=12fcea4b-c2b8-4aab-8a87-63f517585a3b",
         "size": 0
       }
     ],
@@ -2404,7 +3391,7 @@
       },
       {
         "name": "Dossier 5368 voorblad.pdf",
-        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=4fe61b54-99e1-4566-a1f7-ffe1f6ed3b5a",
+        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=46be9eee-ae2f-47c3-9c8b-032b3733420c",
         "size": 0
       }
     ],
@@ -8166,7 +9153,7 @@
     "source_url": "https://openbesluitvorming.nl/?organization=utrecht&view=meeting%3Aibabs%3Agemeente%3Autrecht%3A8a3baafd-17bb-4b7c-9730-57e6a1321732",
     "attachments": [
       {
-        "name": "Raadsvoorstel Kaderstelling Nota van Uitgangspunten (UPG) voor delegatie wijziging omgevingsplan",
+        "name": "VERVALLEN Raadsvoorstel Kaderstelling Nota van Uitgangspunten (UPG) voor delegatie wijziging omgevingsplan",
         "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a3aa2d22-52c4-4658-8718-9d18dcda0cef",
         "size": 0
       },
