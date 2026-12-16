@@ -1,5 +1,5 @@
 {
- "cursor": "161408",
+ "cursor": "161481",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -3210,9 +3210,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:a6dce8e4-8e8f-495c-835a-116131a9961d",
+       "id": "document:ibabs:gemeente:utrecht:95621ba5-5f90-4f1a-8e75-92a7dfd36f6e",
        "name": "Dossier 5523 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a6dce8e4-8e8f-495c-835a-116131a9961d"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=95621ba5-5f90-4f1a-8e75-92a7dfd36f6e"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:133be2dc-9cd5-4626-bf18-ed2e584ca9ae",
@@ -3271,9 +3271,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:84c0363c-0643-494c-bf06-bae0b47c5024",
+       "id": "document:ibabs:gemeente:utrecht:b5698182-8d66-4b58-a5ac-d82c5e0f7dfe",
        "name": "Dossier 5590 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=84c0363c-0643-494c-bf06-bae0b47c5024"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b5698182-8d66-4b58-a5ac-d82c5e0f7dfe"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:59a020ae-39c7-45bd-b408-0684d27fcb6b",
@@ -3281,9 +3281,9 @@
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=59a020ae-39c7-45bd-b408-0684d27fcb6b"
       },
       {
-       "id": "document:ibabs:gemeente:utrecht:34adab87-6eb5-440d-b9dd-8be95ac3e3b9",
+       "id": "document:ibabs:gemeente:utrecht:4107fe50-b4de-4045-9120-a482f166703a",
        "name": "Reglement van Orde gemeenteraad Utrecht 17 dec 2026 DEF",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=34adab87-6eb5-440d-b9dd-8be95ac3e3b9"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=4107fe50-b4de-4045-9120-a482f166703a"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:7f9a957a-dfb3-4db8-b247-082efe8be387",
@@ -3296,9 +3296,9 @@
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=ac4a652b-6150-4845-81b0-d9c9eb3cc234"
       },
       {
-       "id": "document:ibabs:gemeente:utrecht:031e215b-cb37-46b1-81ca-5dba7f991662",
+       "id": "document:ibabs:gemeente:utrecht:906dddab-93a2-489c-b9f3-a85b6249c43c",
        "name": "Reglement van Orde gemeenteraad Utrecht 17 dec 2026 MW",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=031e215b-cb37-46b1-81ca-5dba7f991662"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=906dddab-93a2-489c-b9f3-a85b6249c43c"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:fa15c82e-880d-4296-8d32-e3a406095240",
@@ -3474,9 +3474,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:d7580998-5a27-4d45-a2a0-259232e47a8d",
+       "id": "document:ibabs:gemeente:utrecht:aa37e0da-aaa9-44c0-ac49-460976327c3c",
        "name": "Dossier 5564 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=d7580998-5a27-4d45-a2a0-259232e47a8d"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=aa37e0da-aaa9-44c0-ac49-460976327c3c"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:9c7ba2f7-2df7-4788-b189-b59459cec9cf",
@@ -3497,9 +3497,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:640ac328-8584-45fd-8cb9-d17962dbb0f2",
+       "id": "document:ibabs:gemeente:utrecht:b2528eb5-39e2-4256-8d52-5f9287de2dff",
        "name": "Dossier 5550 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=640ac328-8584-45fd-8cb9-d17962dbb0f2"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b2528eb5-39e2-4256-8d52-5f9287de2dff"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:29333be6-01aa-4843-92ca-f557649c9af9",
@@ -3548,9 +3548,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:c2344fd7-4848-499d-9c77-83c2a13ff428",
+       "id": "document:ibabs:gemeente:utrecht:09013bad-4e05-43f3-b9a0-f995d862fee2",
        "name": "Dossier 5555 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c2344fd7-4848-499d-9c77-83c2a13ff428"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=09013bad-4e05-43f3-b9a0-f995d862fee2"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:8a9f8b9b-b206-48a2-b119-f2897e585f84",
@@ -3683,9 +3683,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:f8b186bb-f89a-4e18-a057-d28933d26798",
+       "id": "document:ibabs:gemeente:utrecht:bac32919-96e9-4c1c-8bb3-685db7ccca5a",
        "name": "Dossier 5506 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f8b186bb-f89a-4e18-a057-d28933d26798"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=bac32919-96e9-4c1c-8bb3-685db7ccca5a"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:ab0a4f52-c098-436e-a36e-5aadade0665f",
@@ -3724,9 +3724,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:668cac15-b251-4774-9420-a0058ab0f4f8",
+       "id": "document:ibabs:gemeente:utrecht:11f9aae5-7df9-4379-be33-61fe3195624c",
        "name": "Dossier 5507 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=668cac15-b251-4774-9420-a0058ab0f4f8"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=11f9aae5-7df9-4379-be33-61fe3195624c"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:5ebd1e16-cc6a-4e8f-b472-94f06a2dcdd6",
@@ -3747,9 +3747,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:6f4b31fe-5ffd-4beb-9618-97a48661c11e",
+       "id": "document:ibabs:gemeente:utrecht:a229ace5-2f8a-49cd-b3af-7c4267410ebc",
        "name": "Dossier 5455 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6f4b31fe-5ffd-4beb-9618-97a48661c11e"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a229ace5-2f8a-49cd-b3af-7c4267410ebc"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:3d8b672f-34c0-4eb8-808b-d97cfa237a99",
@@ -3788,9 +3788,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:411bf9ae-a933-409f-9fa7-10aaac2a9fba",
+       "id": "document:ibabs:gemeente:utrecht:296479a8-aae2-4c7d-96d3-fd1accef7d0f",
        "name": "Dossier 5421 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=411bf9ae-a933-409f-9fa7-10aaac2a9fba"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=296479a8-aae2-4c7d-96d3-fd1accef7d0f"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:0c1d5dde-4700-420d-84f9-8fdcadacf0a8",
@@ -4175,6 +4175,44 @@
      "id": "agenda_item:ibabs:gemeente:utrecht:0323c5c3-cdfc-4e14-9e23-a5be9570a3dd",
      "is_heading": false,
      "title": "Raadsvoorstel Normenkader rechtmatigheid 2026"
+    },
+    {
+     "agenda_items": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:0b3f8ce8-6900-4faa-a3b2-d898dbea0421",
+       "name": "Raadsvoorstel_rekenkamerrapport_Nog_niet_in_de_buurt[1]",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=0b3f8ce8-6900-4faa-a3b2-d898dbea0421"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:daa12b77-6bfe-40e5-8382-c355706048bf",
+       "name": "Rekenkamerrapport_Nog niet in de buurt",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=daa12b77-6bfe-40e5-8382-c355706048bf"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:f6d06fd2-2e1a-426a-beb3-1c551711adf7",
+       "name": "Aanbiedingsbrief_gemeenteraad_raadsvoorstel_Nog_niet_in_de_buurt[1]",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f6d06fd2-2e1a-426a-beb3-1c551711adf7"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:f9dc6864-bf10-41d1-807f-de7911df29f6",
+       "name": "Infographic_Nog_niet_in_de_buurt[1]",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f9dc6864-bf10-41d1-807f-de7911df29f6"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:72ded354-43e6-461b-88e2-0220b4f5723b",
+       "name": "Persbericht_Nog_niet_in_de_buurt[1]",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=72ded354-43e6-461b-88e2-0220b4f5723b"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:c1a831e4-437d-41d4-9b9c-2eb55a0e435d",
+       "name": "Publiekssamenvatting_Nog_niet_in_de_buurt[1]",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c1a831e4-437d-41d4-9b9c-2eb55a0e435d"
+      }
+     ],
+     "id": "agenda_item:ibabs:gemeente:utrecht:b493b0fe-d503-43ff-a826-68e499c3d9cb",
+     "is_heading": false,
+     "title": "Rekenkamerrapport: Nog niet in de buurt"
     }
    ],
    "name": "Raadsvoorstellen weekoverzicht",
