@@ -1,5 +1,5 @@
 {
- "cursor": "161373",
+ "cursor": "161408",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -3151,7 +3151,18 @@
     },
     {
      "agenda_items": [],
-     "documents": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:14a05872-8315-4aaa-b447-23b3b7c5bbae",
+       "name": "Raadsvoorstel opheffing geheimhouding 17 december 2026",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=14a05872-8315-4aaa-b447-23b3b7c5bbae"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:5e4b6557-f75b-46d8-ba6f-bd755778a6bf",
+       "name": "Overzicht geheimhouding - gemeenteraad 17 december 2026",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=5e4b6557-f75b-46d8-ba6f-bd755778a6bf"
+      }
+     ],
      "id": "agenda_item:ibabs:gemeente:utrecht:d2c4ea7b-360b-4a65-9e70-90a3e34061f7",
      "is_heading": false,
      "title": "Opheffing geheimhouding"
@@ -3199,9 +3210,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:c9640554-6f07-49d4-8bc9-ca48849b6e9e",
+       "id": "document:ibabs:gemeente:utrecht:a6dce8e4-8e8f-495c-835a-116131a9961d",
        "name": "Dossier 5523 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c9640554-6f07-49d4-8bc9-ca48849b6e9e"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a6dce8e4-8e8f-495c-835a-116131a9961d"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:133be2dc-9cd5-4626-bf18-ed2e584ca9ae",
@@ -3260,9 +3271,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:3f33d49f-98d9-403c-9ea9-963d51547b44",
+       "id": "document:ibabs:gemeente:utrecht:84c0363c-0643-494c-bf06-bae0b47c5024",
        "name": "Dossier 5590 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3f33d49f-98d9-403c-9ea9-963d51547b44"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=84c0363c-0643-494c-bf06-bae0b47c5024"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:59a020ae-39c7-45bd-b408-0684d27fcb6b",
@@ -3463,9 +3474,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:a44d8388-e66a-498b-a4c2-326136df127d",
+       "id": "document:ibabs:gemeente:utrecht:d7580998-5a27-4d45-a2a0-259232e47a8d",
        "name": "Dossier 5564 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=a44d8388-e66a-498b-a4c2-326136df127d"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=d7580998-5a27-4d45-a2a0-259232e47a8d"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:9c7ba2f7-2df7-4788-b189-b59459cec9cf",
@@ -3486,17 +3497,27 @@
      "agenda_items": [],
      "documents": [
       {
+       "id": "document:ibabs:gemeente:utrecht:640ac328-8584-45fd-8cb9-d17962dbb0f2",
+       "name": "Dossier 5550 voorblad.pdf",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=640ac328-8584-45fd-8cb9-d17962dbb0f2"
+      },
+      {
        "id": "document:ibabs:gemeente:utrecht:29333be6-01aa-4843-92ca-f557649c9af9",
        "name": "Raadsvoorstel Normenkader rechtmatigheid 2026",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=29333be6-01aa-4843-92ca-f557649c9af9"
       },
       {
-       "id": "document:ibabs:gemeente:utrecht:6b0e9d2e-648b-4c8d-a7a8-39b98c561cbf",
-       "name": "Normenkader rechtmatigheid 2026",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6b0e9d2e-648b-4c8d-a7a8-39b98c561cbf"
+       "id": "document:ibabs:gemeente:utrecht:cf3ba8c7-dd09-4e41-9646-42872a48e954",
+       "name": "Normenkader rechtmatigheid 2026 (december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=cf3ba8c7-dd09-4e41-9646-42872a48e954"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:296d9701-1aa6-43e6-b16e-e9353978770f",
+       "name": "MET WIJZIGINGEN Normenkader rechtmatigheid 2026",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=296d9701-1aa6-43e6-b16e-e9353978770f"
       }
      ],
-     "id": "agenda_item:ibabs:gemeente:utrecht:6ea0fec0-6dc1-4ba8-b9db-a69cb2072695",
+     "id": "agenda_item:ibabs:gemeente:utrecht:d191fdab-92ca-4070-89d9-0a311b8a874f",
      "is_heading": false,
      "title": "Raadsvoorstel Normenkader rechtmatigheid 2026"
     },
@@ -3527,9 +3548,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:02480055-5425-4f19-bf97-b4dc0c9ffe02",
+       "id": "document:ibabs:gemeente:utrecht:c2344fd7-4848-499d-9c77-83c2a13ff428",
        "name": "Dossier 5555 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=02480055-5425-4f19-bf97-b4dc0c9ffe02"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c2344fd7-4848-499d-9c77-83c2a13ff428"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:8a9f8b9b-b206-48a2-b119-f2897e585f84",
@@ -3662,9 +3683,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:1ba84535-4abb-4e86-aa8a-7c8bc056657a",
+       "id": "document:ibabs:gemeente:utrecht:f8b186bb-f89a-4e18-a057-d28933d26798",
        "name": "Dossier 5506 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=1ba84535-4abb-4e86-aa8a-7c8bc056657a"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f8b186bb-f89a-4e18-a057-d28933d26798"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:ab0a4f52-c098-436e-a36e-5aadade0665f",
@@ -3703,9 +3724,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:cf92072e-338a-4ced-80c7-a15f5bbd530c",
+       "id": "document:ibabs:gemeente:utrecht:668cac15-b251-4774-9420-a0058ab0f4f8",
        "name": "Dossier 5507 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=cf92072e-338a-4ced-80c7-a15f5bbd530c"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=668cac15-b251-4774-9420-a0058ab0f4f8"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:5ebd1e16-cc6a-4e8f-b472-94f06a2dcdd6",
@@ -3726,9 +3747,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:7bd94de4-6a8a-4f8b-8538-224c1f4015a0",
+       "id": "document:ibabs:gemeente:utrecht:6f4b31fe-5ffd-4beb-9618-97a48661c11e",
        "name": "Dossier 5455 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7bd94de4-6a8a-4f8b-8538-224c1f4015a0"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6f4b31fe-5ffd-4beb-9618-97a48661c11e"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:3d8b672f-34c0-4eb8-808b-d97cfa237a99",
@@ -3767,9 +3788,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:f49eacb4-9a0c-43c1-be7a-263cce106198",
+       "id": "document:ibabs:gemeente:utrecht:411bf9ae-a933-409f-9fa7-10aaac2a9fba",
        "name": "Dossier 5421 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f49eacb4-9a0c-43c1-be7a-263cce106198"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=411bf9ae-a933-409f-9fa7-10aaac2a9fba"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:0c1d5dde-4700-420d-84f9-8fdcadacf0a8",
@@ -4129,6 +4150,35 @@
    ],
    "name": "Raadsvoorstellen weekoverzicht",
    "start_date": "2026-10-25T00:00:00Z"
+  },
+  "meeting:ibabs:gemeente:utrecht:e18971e0-d187-46dd-b6c6-4ffdf98d6073": {
+   "agenda": [
+    {
+     "agenda_items": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:29333be6-01aa-4843-92ca-f557649c9af9",
+       "name": "Raadsvoorstel Normenkader rechtmatigheid 2026",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=29333be6-01aa-4843-92ca-f557649c9af9"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:cf3ba8c7-dd09-4e41-9646-42872a48e954",
+       "name": "Normenkader rechtmatigheid 2026 (december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=cf3ba8c7-dd09-4e41-9646-42872a48e954"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:296d9701-1aa6-43e6-b16e-e9353978770f",
+       "name": "MET WIJZIGINGEN Normenkader rechtmatigheid 2026",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=296d9701-1aa6-43e6-b16e-e9353978770f"
+      }
+     ],
+     "id": "agenda_item:ibabs:gemeente:utrecht:0323c5c3-cdfc-4e14-9e23-a5be9570a3dd",
+     "is_heading": false,
+     "title": "Raadsvoorstel Normenkader rechtmatigheid 2026"
+    }
+   ],
+   "name": "Raadsvoorstellen weekoverzicht",
+   "start_date": "2026-12-20T00:00:00Z"
   },
   "meeting:ibabs:gemeente:utrecht:e631034f-f86b-4d5a-a5f6-14c2ef8ed2c3": {
    "agenda": [
