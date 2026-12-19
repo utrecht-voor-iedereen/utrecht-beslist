@@ -1,5 +1,5 @@
 {
- "cursor": "161797",
+ "cursor": "161991",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -3161,6 +3161,11 @@
        "id": "document:ibabs:gemeente:utrecht:5e4b6557-f75b-46d8-ba6f-bd755778a6bf",
        "name": "Overzicht geheimhouding - gemeenteraad 17 december 2026",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=5e4b6557-f75b-46d8-ba6f-bd755778a6bf"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:f85a7f4c-422a-45d5-924e-083eec5e020c",
+       "name": "Raadsbesluit opheffing geheimhouding (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f85a7f4c-422a-45d5-924e-083eec5e020c"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:d2c4ea7b-360b-4a65-9e70-90a3e34061f7",
@@ -3187,6 +3192,11 @@
        "id": "document:ibabs:gemeente:utrecht:e762ae9c-e99c-4da3-a231-4547d7c3d86d",
        "name": "Raadsbesluit Benoeming commissieleden 17 december 2026",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e762ae9c-e99c-4da3-a231-4547d7c3d86d"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:4ee4a301-320d-4f4b-b79e-774317ef2b9c",
+       "name": "Raadsbesluit Benoeming commissieleden 17 december 2026 (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=4ee4a301-320d-4f4b-b79e-774317ef2b9c"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:07fec02b-2840-4a52-abb5-bcf0f4014642",
@@ -3200,6 +3210,11 @@
        "id": "document:ibabs:gemeente:utrecht:db47a15a-5cca-469f-8819-203b8e082983",
        "name": "Raadsvoorstel indeling presidium",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=db47a15a-5cca-469f-8819-203b8e082983"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:fa9ce44c-3514-4603-b69d-fa4a3bf0d454",
+       "name": "Raadsbesluit indeling presidium (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=fa9ce44c-3514-4603-b69d-fa4a3bf0d454"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:36cc3ec0-bf3c-43cd-bfa0-92c5d02ac9bf",
@@ -3210,9 +3225,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:42cce2c1-15bb-445c-9356-21a5d1025082",
+       "id": "document:ibabs:gemeente:utrecht:cd1c1b0c-9dbf-4991-9f14-a3ffeca95c2c",
        "name": "Dossier 5523 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=42cce2c1-15bb-445c-9356-21a5d1025082"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=cd1c1b0c-9dbf-4991-9f14-a3ffeca95c2c"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:133be2dc-9cd5-4626-bf18-ed2e584ca9ae",
@@ -3243,6 +3258,11 @@
        "id": "document:ibabs:gemeente:utrecht:e8865818-d78c-4f75-b645-8d8007b666f6",
        "name": "Persbericht rapport Richting aangeven",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e8865818-d78c-4f75-b645-8d8007b666f6"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:cf9e81d6-e98c-4e2d-8702-3c1dc4dd8383",
+       "name": "Raadsbesluit Rekenkamerrapport Richting aangeven (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=cf9e81d6-e98c-4e2d-8702-3c1dc4dd8383"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:3a6bafbf-34b4-4be5-a789-fc9669d345b0",
@@ -3261,6 +3281,11 @@
        "id": "document:ibabs:gemeente:utrecht:85d9cee4-5f47-47f5-bf4b-ae7aec22098b",
        "name": "Verordening onroerende-zaakbelasting 2027 gemeente Utrecht",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=85d9cee4-5f47-47f5-bf4b-ae7aec22098b"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:b5378933-b3a2-4658-aa6e-b2c72a35bf6b",
+       "name": "Raadsbesluit Verordening onroerende-zaakbelasting 2027 gemeente Utrecht (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b5378933-b3a2-4658-aa6e-b2c72a35bf6b"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:7176131c-fd2a-4f25-9bf7-1976956db25b",
@@ -3271,9 +3296,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:8432522b-fc53-4c7c-a170-6898c32ee321",
+       "id": "document:ibabs:gemeente:utrecht:c65fc858-3678-40b8-bb3e-9f7cbbaa5138",
        "name": "Dossier 5590 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=8432522b-fc53-4c7c-a170-6898c32ee321"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c65fc858-3678-40b8-bb3e-9f7cbbaa5138"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:59a020ae-39c7-45bd-b408-0684d27fcb6b",
@@ -3464,6 +3489,11 @@
        "id": "document:ibabs:gemeente:utrecht:96f226e1-12dd-4d53-a4d1-821a1b533585",
        "name": "Mandaatregeling raad en BM met toelichting 17 dec 2026 MW",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=96f226e1-12dd-4d53-a4d1-821a1b533585"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:85aa605a-cf79-4311-b511-c5702b9a766c",
+       "name": "Raadsbesluit Aanpassing Varia Verordeningen Presidium, Werkgeverscommissie e.a. (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=85aa605a-cf79-4311-b511-c5702b9a766c"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:ab6fb60f-2d0d-46d7-adca-b3e61e531a9a",
@@ -3474,9 +3504,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:b3921fe4-b5fb-43da-9b41-a55e2e8e2035",
+       "id": "document:ibabs:gemeente:utrecht:fb673f95-c1e9-4f5a-8459-cb8ec0fb6dd4",
        "name": "Dossier 5564 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b3921fe4-b5fb-43da-9b41-a55e2e8e2035"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=fb673f95-c1e9-4f5a-8459-cb8ec0fb6dd4"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:9c7ba2f7-2df7-4788-b189-b59459cec9cf",
@@ -3487,6 +3517,11 @@
        "id": "document:ibabs:gemeente:utrecht:f42b5f3d-5798-4588-8ddb-d624a7cdf4fb",
        "name": "Eindejaarswijziging Programmabegroting 2026",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f42b5f3d-5798-4588-8ddb-d624a7cdf4fb"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:95cfbe6a-bbd2-46de-97df-9493460cc9f9",
+       "name": "Raadsbesluit Eindejaarswijziging Programmabegroting 2026 (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=95cfbe6a-bbd2-46de-97df-9493460cc9f9"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:32cb9b68-3909-4a8d-bfb9-2530b3fa22b1",
@@ -3497,9 +3532,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:84614716-0bd6-4e05-bcd0-363f8b5b40da",
+       "id": "document:ibabs:gemeente:utrecht:b843d206-d894-4dc5-bcae-b9b1bccaadb2",
        "name": "Dossier 5550 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=84614716-0bd6-4e05-bcd0-363f8b5b40da"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b843d206-d894-4dc5-bcae-b9b1bccaadb2"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:29333be6-01aa-4843-92ca-f557649c9af9",
@@ -3515,6 +3550,11 @@
        "id": "document:ibabs:gemeente:utrecht:296d9701-1aa6-43e6-b16e-e9353978770f",
        "name": "MET WIJZIGINGEN Normenkader rechtmatigheid 2026",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=296d9701-1aa6-43e6-b16e-e9353978770f"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:e5e89340-6985-4262-af8f-cd4d0212ef92",
+       "name": "Raadsbesluit Normenkader rechtmatigheid 2026 (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e5e89340-6985-4262-af8f-cd4d0212ef92"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:d191fdab-92ca-4070-89d9-0a311b8a874f",
@@ -3538,6 +3578,11 @@
        "id": "document:ibabs:gemeente:utrecht:d46cf487-ea50-48d1-bfc7-0f16cd88b676",
        "name": "Beleidsnota Veiligheidsagenda Utrecht 2027-2030",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=d46cf487-ea50-48d1-bfc7-0f16cd88b676"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:6508007e-acb5-417d-96c4-cb6997ce3f33",
+       "name": "Raadsbesluit Beleidsnota Veiligheidsagenda Utrecht 2027-2030 (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=6508007e-acb5-417d-96c4-cb6997ce3f33"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:51f7433e-9ad8-4bad-9bd3-b9b9936ebfed",
@@ -3548,9 +3593,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:13fa7a44-6bc6-4015-a25f-cf3fe74a128e",
+       "id": "document:ibabs:gemeente:utrecht:848f5424-714f-4f08-ae37-29c50fc1668d",
        "name": "Dossier 5555 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=13fa7a44-6bc6-4015-a25f-cf3fe74a128e"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=848f5424-714f-4f08-ae37-29c50fc1668d"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:8a9f8b9b-b206-48a2-b119-f2897e585f84",
@@ -3596,6 +3641,11 @@
        "id": "document:ibabs:gemeente:utrecht:246bddb9-12c6-4fa0-9fe6-8a284ab20aaa",
        "name": "Nota van Antwoord MIRT-verkenning OV en Wonen",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=246bddb9-12c6-4fa0-9fe6-8a284ab20aaa"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:15e1707b-8343-4ec4-8d4b-d755f0332f31",
+       "name": "Raadsbesluit Voorkeursbeslissing Merwedelijn",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=15e1707b-8343-4ec4-8d4b-d755f0332f31"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:90b19aa6-1810-42f2-8622-d0750482e492",
@@ -3683,9 +3733,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:53a73259-8193-4267-9097-239cef861989",
+       "id": "document:ibabs:gemeente:utrecht:e6b393ce-87de-4349-a912-64701bcdd523",
        "name": "Dossier 5506 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=53a73259-8193-4267-9097-239cef861989"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e6b393ce-87de-4349-a912-64701bcdd523"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:ab0a4f52-c098-436e-a36e-5aadade0665f",
@@ -3724,9 +3774,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:ed69cd8e-756e-457f-94df-fbd69ef5a8d0",
+       "id": "document:ibabs:gemeente:utrecht:4d2dd51d-a234-4d02-b6a6-ed341d21b940",
        "name": "Dossier 5507 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=ed69cd8e-756e-457f-94df-fbd69ef5a8d0"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=4d2dd51d-a234-4d02-b6a6-ed341d21b940"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:5ebd1e16-cc6a-4e8f-b472-94f06a2dcdd6",
@@ -3747,9 +3797,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:7eff785c-3523-485c-b7b9-55383f2a52b4",
+       "id": "document:ibabs:gemeente:utrecht:4e66d992-a481-4b2e-bdb7-4c9624776593",
        "name": "Dossier 5455 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7eff785c-3523-485c-b7b9-55383f2a52b4"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=4e66d992-a481-4b2e-bdb7-4c9624776593"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:3d8b672f-34c0-4eb8-808b-d97cfa237a99",
@@ -3765,6 +3815,11 @@
        "id": "document:ibabs:gemeente:utrecht:83414d00-c949-459b-9d64-c3e5ade05df1",
        "name": "MET WIJZIGINGEN Raadsvoorstel Kaderstelling NvU (UPG) voor delegatie omgevingsplan",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=83414d00-c949-459b-9d64-c3e5ade05df1"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:c576a866-60d2-4756-87f9-00bc02890d32",
+       "name": "Raadsbesluit Kaderstelling Nota van Uitgangspunten (UPG) voor delegatie omgevingsplan (toegevoegd op 18 december 2026)",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c576a866-60d2-4756-87f9-00bc02890d32"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:d14df40e-a978-4183-a7ef-94e221026a79",
@@ -3788,9 +3843,9 @@
      "agenda_items": [],
      "documents": [
       {
-       "id": "document:ibabs:gemeente:utrecht:ef78e123-8627-4f78-b3fe-f95900eb8d15",
+       "id": "document:ibabs:gemeente:utrecht:bfc26fa6-2b5d-450e-b86e-688f1b84ced3",
        "name": "Dossier 5421 voorblad.pdf",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=ef78e123-8627-4f78-b3fe-f95900eb8d15"
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=bfc26fa6-2b5d-450e-b86e-688f1b84ced3"
       },
       {
        "id": "document:ibabs:gemeente:utrecht:0c1d5dde-4700-420d-84f9-8fdcadacf0a8",
@@ -3816,6 +3871,11 @@
        "id": "document:ibabs:gemeente:utrecht:967784d3-6127-487c-b7d2-b2b5b416c116",
        "name": "Aanmeldnotitie plan-mer-beoordeling Scharlakendreef 3",
        "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=967784d3-6127-487c-b7d2-b2b5b416c116"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:8b64d434-eaaf-4efa-8696-0b2145f7f3e5",
+       "name": "Raadsbesluit Vaststellen Nota van Uitgangspunten herontwikkeling Scharlakendreef 3",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=8b64d434-eaaf-4efa-8696-0b2145f7f3e5"
       }
      ],
      "id": "agenda_item:ibabs:gemeente:utrecht:d0882df8-454c-4eb3-879f-7f67ddc551f3",
@@ -4153,6 +4213,44 @@
   },
   "meeting:ibabs:gemeente:utrecht:e18971e0-d187-46dd-b6c6-4ffdf98d6073": {
    "agenda": [
+    {
+     "agenda_items": [],
+     "documents": [
+      {
+       "id": "document:ibabs:gemeente:utrecht:b51ea57e-d0c5-4e21-8ae9-b01402a7ecf6",
+       "name": "Raadsvoorstel Vestigen Voorkeursrecht op garage Faustdreef in Utrecht Overvecht",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=b51ea57e-d0c5-4e21-8ae9-b01402a7ecf6"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:485cdcb4-dd71-4224-b9cc-2edce0a3364c",
+       "name": "Tekening a41.154a",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=485cdcb4-dd71-4224-b9cc-2edce0a3364c"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:e82010fa-2218-4067-adc6-cb9eac5f78a6",
+       "name": "Perceellijst Faustdreef",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e82010fa-2218-4067-adc6-cb9eac5f78a6"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:33d5b8fd-2432-40ab-97ef-7aba14202462",
+       "name": "CONCEPT Publicatietekst Gemeenteblad na besluit raad Faustdreef",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=33d5b8fd-2432-40ab-97ef-7aba14202462"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:47f850ae-dda0-4df4-8165-0d2b56708a8b",
+       "name": "CONCEPT Aangetekende brief aan eigenaar na besluit raad Faustdreef",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=47f850ae-dda0-4df4-8165-0d2b56708a8b"
+      },
+      {
+       "id": "document:ibabs:gemeente:utrecht:3076e376-9aa1-4cb7-9b85-6a99dbfc386b",
+       "name": "Flyer Het vestigen van een voorkeursrecht onder de Omgevingswet",
+       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3076e376-9aa1-4cb7-9b85-6a99dbfc386b"
+      }
+     ],
+     "id": "agenda_item:ibabs:gemeente:utrecht:370fc2c7-9068-4304-8108-6259a0faf83e",
+     "is_heading": false,
+     "title": "Raadsvoorstel Vestigen Voorkeursrecht op garage Faustdreef in Utrecht Overvecht"
+    },
     {
      "agenda_items": [],
      "documents": [
@@ -4497,5 +4595,5 @@
    "start_date": "2026-09-20T00:00:00Z"
   }
  },
- "snapshot_at": "2026-12-11T22:27:00.804393+00:00"
+ "snapshot_at": "2026-12-19T11:02:28.587649+00:00"
 }
