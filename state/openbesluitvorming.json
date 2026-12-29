@@ -1,5 +1,5 @@
 {
- "cursor": "162290",
+ "cursor": "162300",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -989,65 +989,6 @@
    ],
    "name": "Raadsvoorstellen weekoverzicht",
    "start_date": "2026-09-13T00:00:00Z"
-  },
-  "meeting:ibabs:gemeente:utrecht:1b568907-dc7d-4b64-927c-bb427595bcf1": {
-   "agenda": [
-    {
-     "agenda_items": [],
-     "documents": [
-      {
-       "id": "document:ibabs:gemeente:utrecht:3ff2eccd-7d8e-48d8-9207-ec4ddc4a3174",
-       "name": "Raadsvoorstel vaststellen TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=3ff2eccd-7d8e-48d8-9207-ec4ddc4a3174"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:e14b36b5-5f21-4185-b8e1-40e33b96eeb3",
-       "name": "Vaststellingsrapport Omgevingplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan (augustus 2026)",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=e14b36b5-5f21-4185-b8e1-40e33b96eeb3"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:72b7ef33-f8e7-45be-ad83-4884f3f166a5",
-       "name": "TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan_Motivering wijzigingsbesluit (augustus 2026)",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=72b7ef33-f8e7-45be-ad83-4884f3f166a5"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:358cf656-6e62-4441-8cb3-db35fd96d3eb",
-       "name": "TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan_Bijlagen motivering",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=358cf656-6e62-4441-8cb3-db35fd96d3eb"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:f8fba17c-7644-4ad2-99b9-cd93b89049d7",
-       "name": "TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan_Regels",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=f8fba17c-7644-4ad2-99b9-cd93b89049d7"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:5dadf7c5-54dc-4184-96e9-e054049b0559",
-       "name": "TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan_Verbeelding",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=5dadf7c5-54dc-4184-96e9-e054049b0559"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:31c11e7b-bb04-4f28-9208-8977207b80fd",
-       "name": "Link naar RO publiceer definitief TAM-omgevingsplan Jan van Galenstraat-Van Ginnekenlaan (augustus 2026)",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=31c11e7b-bb04-4f28-9208-8977207b80fd"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:c7ac830c-bbe6-4d5d-9d86-567c55324da4",
-       "name": "MET WIJZIGINGEN p 50 Vaststellingsrapport TAM omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=c7ac830c-bbe6-4d5d-9d86-567c55324da4"
-      },
-      {
-       "id": "document:ibabs:gemeente:utrecht:7a4ba80f-e249-42fc-9bc8-f0575ccde679",
-       "name": "MET WIJZIGINGEN p 52-54 TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan_Motivering wijzigingsbesluit",
-       "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Utrecht&id=7a4ba80f-e249-42fc-9bc8-f0575ccde679"
-      }
-     ],
-     "id": "agenda_item:ibabs:gemeente:utrecht:7e47f7f9-e9e1-4725-b68c-1c8ac45f896e",
-     "is_heading": false,
-     "title": "Raadsvoorstel vaststellen TAM-omgevingsplan Jan van Galenstraat-Huizingalaan-Van Ginnekenlaan"
-    }
-   ],
-   "name": "Raadsvoorstellen weekoverzicht",
-   "start_date": "2026-08-30T00:00:00Z"
   },
   "meeting:ibabs:gemeente:utrecht:268807f3-0915-4ad7-a2ba-54653c15a081": {
    "agenda": [],
